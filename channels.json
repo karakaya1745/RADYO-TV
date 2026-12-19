@@ -1,0 +1,5115 @@
+[
+  {
+    "id": "alemfm",
+    "name": "Alem FM",
+    "category": "Pop",
+    "streamUrl": "https://turkmedya.radyotvonline.net/alemfmaac"
+  },
+  {
+    "id": "fenomenclubbin",
+    "name": "Fenomen Clubbin",
+    "category": "Pop",
+    "streamUrl": "https://live.radyofenomen.com/fenomenclubbin/abr/playlist.m3u8"
+  },
+  {
+    "id": "fenomenkarisik",
+    "name": "Fenomen Karışık",
+    "category": "Pop",
+    "streamUrl": "https://live.radyofenomen.com/fenomenkarisik/abr/playlist.m3u8"
+  },
+  {
+    "id": "fenomenturk",
+    "name": "Fenomen Türk",
+    "category": "Pop",
+    "streamUrl": "https://live.radyofenomen.com/fenomenturk/abr/playlist.m3u8"
+  },
+  {
+    "id": "joyfm",
+    "name": "Joy FM",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FM.mp3"
+  },
+  {
+    "id": "joyturk",
+    "name": "Joy Türk",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK128AAC.aac"
+  },
+  {
+    "id": "kafaradyo",
+    "name": "Kafa Radyo",
+    "category": "Pop",
+    "streamUrl": "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
+  },
+  {
+    "id": "kralfm",
+    "name": "Kral FM",
+    "category": "Pop",
+    "streamUrl": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8"
+  },
+  {
+    "id": "kralpop",
+    "name": "Kral Pop",
+    "category": "Pop",
+    "streamUrl": "https://dygedge2.radyotvonline.net/kralpop/playlist.m3u8"
+  },
+  {
+    "id": "metrofm",
+    "name": "Metro FM",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3"
+  },
+  {
+    "id": "number1petrolofisi",
+    "name": "Number 1 Petrol Ofisi",
+    "category": "Pop",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/32_Number1_Petrolofisi.stream/playlist.m3u8"
+  },
+  {
+    "id": "powerfm",
+    "name": "Power FM",
+    "category": "Pop",
+    "streamUrl": "https://listen.powerapp.com.tr/powerfm/abr/playlist.m3u8"
+  },
+  {
+    "id": "powergreece",
+    "name": "Power Greece",
+    "category": "Pop",
+    "streamUrl": "https://listen.powerapp.com.tr/powergreece/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerpop",
+    "name": "Power Pop",
+    "category": "Pop",
+    "streamUrl": "https://listen.powerapp.com.tr/powerpop/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerturk",
+    "name": "Power Türk",
+    "category": "Pop",
+    "streamUrl": "https://listen.powerapp.com.tr/powerturk/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerturkdance",
+    "name": "Power Türk Dance",
+    "category": "Pop",
+    "streamUrl": "https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerturkfm",
+    "name": "Power Türk FM",
+    "category": "Pop",
+    "streamUrl": "https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8"
+  },
+  {
+    "id": "power",
+    "name": "Power+",
+    "category": "Pop",
+    "streamUrl": "https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8"
+  },
+  {
+    "id": "radyofenomen",
+    "name": "Radyo Fenomen",
+    "category": "Pop",
+    "streamUrl": "https://live.radyofenomen.com/fenomen/abr/playlist.m3u8"
+  },
+  {
+    "id": "radyomydonose",
+    "name": "Radyo Mydonose",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MYDONOSE_TURK128AAC.aac"
+  },
+  {
+    "id": "radyoviva",
+    "name": "Radyo Viva",
+    "category": "Pop",
+    "streamUrl": "https://radyoviva.radyotvonline.net/radyovivaaac"
+  },
+  {
+    "id": "showradyo",
+    "name": "Show Radyo",
+    "category": "Pop",
+    "streamUrl": "https://showradyo.radyotvonline.net/showradyoaac"
+  },
+  {
+    "id": "superfm",
+    "name": "Süper FM",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_ITUNES.mp3"
+  },
+  {
+    "id": "virginradio",
+    "name": "Virgin Radio",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO.mp3"
+  },
+  {
+    "id": "powerlove",
+    "name": "Power Love",
+    "category": "Slow",
+    "streamUrl": "https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8"
+  },
+  {
+    "id": "radyo7slow",
+    "name": "Radyo 7 | Slow",
+    "category": "Slow",
+    "streamUrl": "http://37.247.98.8/stream/27/"
+  },
+  {
+    "id": "showakustik",
+    "name": "Show Akustik",
+    "category": "Slow",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_akustik.m3u8"
+  },
+  {
+    "id": "slowturk",
+    "name": "Slow Türk",
+    "category": "Slow",
+    "streamUrl": "https://radyo.duhnet.tv/ak_dtvh_slowturk"
+  },
+  {
+    "id": "turkuvazefsane",
+    "name": "Turkuvaz Efsane",
+    "category": "Slow",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8"
+  },
+  {
+    "id": "ahaberradyo",
+    "name": "A Haber Radyo",
+    "category": "Haber",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8"
+  },
+  {
+    "id": "asporradyo",
+    "name": "A Spor Radyo",
+    "category": "Haber",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8"
+  },
+  {
+    "id": "cnnturkradyo",
+    "name": "CNN Türk Radyo",
+    "category": "Haber",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8"
+  },
+  {
+    "id": "meteorolojininsesiradyosu",
+    "name": "Meteorolojinin Sesi Radyosu",
+    "category": "Haber",
+    "streamUrl": "https://radyomgm.canliyayinda.com/;"
+  },
+  {
+    "id": "ntvradyo",
+    "name": "NTV Radyo",
+    "category": "Haber",
+    "streamUrl": "https://dygedge.radyotvonline.net/ntvradyo/playlist.m3u8"
+  },
+  {
+    "id": "radyospor",
+    "name": "Radyo Spor",
+    "category": "Haber",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8"
+  },
+  {
+    "id": "radyotrafik",
+    "name": "Radyo Trafik",
+    "category": "Haber",
+    "streamUrl": "https://wowza1.radyotvonline.com/saran/trafik.stream/playlist.m3u8"
+  },
+  {
+    "id": "radyotrafikturkiye",
+    "name": "Radyo Trafik Türkiye",
+    "category": "Haber",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyotrafikmarmara/playlist.m3u8"
+  },
+  {
+    "id": "trtradyohaber",
+    "name": "TRT Radyo Haber",
+    "category": "Haber",
+    "streamUrl": "https://rd-trtradyohaber.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "arabeskfm",
+    "name": "Arabesk FM",
+    "category": "Arabesk",
+    "streamUrl": "http://yayin.arabeskfm.biz:8042/;?type=mp3"
+  },
+  {
+    "id": "damarfm",
+    "name": "Damar FM",
+    "category": "Arabesk",
+    "streamUrl": "http://yayin.damarfm.com:8080/;?type=mp3"
+  },
+  {
+    "id": "kalpfm",
+    "name": "Kalp FM",
+    "category": "Arabesk",
+    "streamUrl": "https://yayin.kalpfm.com:8080/stream"
+  },
+  {
+    "id": "lokumfm",
+    "name": "Lokum FM",
+    "category": "Arabesk",
+    "streamUrl": "http://37.247.98.9/stream/493/?/;"
+  },
+  {
+    "id": "radyoalaturka",
+    "name": "Radyo Alaturka",
+    "category": "Arabesk",
+    "streamUrl": "https://yayin.jumboserver.net:9100/stream"
+  },
+  {
+    "id": "radyo7arabesk",
+    "name": "Radyo 7 | Arabesk",
+    "category": "Arabesk",
+    "streamUrl": "http://37.247.98.8/stream/19/"
+  },
+  {
+    "id": "karadenizfm",
+    "name": "Karadeniz FM",
+    "category": "Türkü",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8"
+  },
+  {
+    "id": "radyokolayli",
+    "name": "Radyo Kolaylı",
+    "category": "Türkü",
+    "streamUrl": "http://stream2.rtvtakip.com:8004/;"
+  },
+  {
+    "id": "radyoseymen",
+    "name": "Radyo Seymen",
+    "category": "Türkü",
+    "streamUrl": "https://yayin.radyoseymen.com.tr:1070/stream"
+  },
+  {
+    "id": "radyovivaturku",
+    "name": "Radyo Viva Türkü",
+    "category": "Türkü",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_turku.m3u8"
+  },
+  {
+    "id": "radyo7turku",
+    "name": "Radyo 7 | Türkü",
+    "category": "Türkü",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8"
+  },
+  {
+    "id": "trtturku",
+    "name": "TRT Türkü",
+    "category": "Türkü",
+    "streamUrl": "https://rd-trtturku.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "palnostalji",
+    "name": "Pal Nostalji",
+    "category": "Nostalji",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
+  },
+  {
+    "id": "radyoarmoni",
+    "name": "Radyo Armoni",
+    "category": "Nostalji",
+    "streamUrl": "https://radyo.yayindakiler.com:4084/stream"
+  },
+  {
+    "id": "radyohisar",
+    "name": "Radyo Hisar",
+    "category": "Nostalji",
+    "streamUrl": "https://radyo.yayindakiler.com:4006/;"
+  },
+  {
+    "id": "radyo45lik",
+    "name": "Radyo 45lik",
+    "category": "Nostalji",
+    "streamUrl": "https://stream.radyo45lik.com:4545/stream"
+  },
+  {
+    "id": "radyoturkuvaz",
+    "name": "Radyo Turkuvaz",
+    "category": "Resmi",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8"
+  },
+  {
+    "id": "trtfm",
+    "name": "TRT FM",
+    "category": "Resmi",
+    "streamUrl": "https://rd-trtfm.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtnagme",
+    "name": "TRT Nağme",
+    "category": "Resmi",
+    "streamUrl": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtradyo1",
+    "name": "TRT Radyo 1",
+    "category": "Resmi",
+    "streamUrl": "https://rd-trtradyo1.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtradyo3",
+    "name": "TRT Radyo 3",
+    "category": "Resmi",
+    "streamUrl": "https://rd-trtradyo3.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "diyanetradyo",
+    "name": "Diyanet Radyo",
+    "category": "Dini",
+    "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8"
+  },
+  {
+    "id": "adanaefsaneradyo",
+    "name": "Adana Efsane Radyo",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://host10.onlineradyotv.net/9602/stream?/;stream.mp3"
+  },
+  {
+    "id": "adanafm",
+    "name": "Adana FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://host10.onlineradyotv.net/8004/stream?/;stream.mp3"
+  },
+  {
+    "id": "adanakozanfm",
+    "name": "Adana Kozan Fm",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://sslyayin.netyayin.net/3401/stream/;stream.mp3"
+  },
+  {
+    "id": "adanalokumfm",
+    "name": "Adana Lokum Fm",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://www.radyoplay.net/proxy.php"
+  },
+  {
+    "id": "adanamaviradyo",
+    "name": "Adana Mavi Radyo",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.radyolarburada.com/listen/maviradyo/maviradyo?"
+  },
+  {
+    "id": "adanaradyobaskent",
+    "name": "Adana Radyo Başkent",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://radyo.kanalb.tr/adana?/;stream.mp3"
+  },
+  {
+    "id": "adanaradyocukurova",
+    "name": "Adana Radyo Çukurova",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://host10.onlineradyotv.net/8010/stream?/;stream.mp3"
+  },
+  {
+    "id": "adanaradyoguney",
+    "name": "Adana Radyo Güney",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.radyolarburada.com:8250/stream?/;stream.mp3"
+  },
+  {
+    "id": "adanaradyoone",
+    "name": "Adana Radyo One",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "http://radioone.ozelip.com/8162/stream"
+  },
+  {
+    "id": "adanasuperfm",
+    "name": "Adana Süper FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://radyo.yayindakiler.com:4002/;"
+  },
+  {
+    "id": "akdenizfmadana1057",
+    "name": "Akdeniz FM Adana 105.7",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://host10.onlineradyotv.net/8012/stream?/;stream.mp3"
+  },
+  {
+    "id": "askfmturkiye",
+    "name": "Aşk FM Türkiye",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://askfmturkiye.com/uploads/mp3/track_698467692df5a.mp3"
+  },
+  {
+    "id": "barisradyo",
+    "name": "Barış Radyo",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://yayin2.canliyayin.org:9350/stream?/;stream.mp3"
+  },
+  {
+    "id": "crtfm",
+    "name": "Crt FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9420/stream"
+  },
+  {
+    "id": "jestfm",
+    "name": "Jest FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8098/stream"
+  },
+  {
+    "id": "kozanfm",
+    "name": "Kozan FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://sslyayin.netyayin.net/kozanfm/stream"
+  },
+  {
+    "id": "mavifmturkiye",
+    "name": "Mavi FM Türkiye",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9372/stream"
+  },
+  {
+    "id": "meskfm",
+    "name": "Meşk FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com/meskfm"
+  },
+  {
+    "id": "meskfm955",
+    "name": "Meşk Fm 95.5",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.radyolarburada.com:8130/stream?/;stream.mp3"
+  },
+  {
+    "id": "nursfm",
+    "name": "Nurs FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8136/stream"
+  },
+  {
+    "id": "radioonefm",
+    "name": "Radio One FM",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8224/stream"
+  },
+  {
+    "id": "radyocukurova",
+    "name": "Radyo Çukurova",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8138/stream"
+  },
+  {
+    "id": "radyodeva",
+    "name": "Radyo Deva",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://radyo.yayindakiler.com:3040/;"
+  },
+  {
+    "id": "radyoefebey",
+    "name": "Radyo Efebey",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://radyo.radyoimza.com:8016/stream/;stream.mp3"
+  },
+  {
+    "id": "radyoerkan",
+    "name": "Radyo Erkan",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.radyolarburada.com:8095/stream"
+  },
+  {
+    "id": "radyoguney",
+    "name": "Radyo Güney",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://stream.radyolarburada.com/listen/guneyfm/stream"
+  },
+  {
+    "id": "radyosefa",
+    "name": "Radyo Sefa",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://host10.onlineradyotv.net/8500/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoseyhan",
+    "name": "Radyo Seyhan",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://host10.onlineradyotv.net/8092/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyosis",
+    "name": "Radyo Sis",
+    "category": "Yerel",
+    "city": "Adana",
+    "streamUrl": "https://live.radyositesihazir.com:8082/stream?/;stream.mp3"
+  },
+  {
+    "id": "adiyamanguneyradyo",
+    "name": "Adıyaman Güney Radyo",
+    "category": "Yerel",
+    "city": "Adıyaman",
+    "streamUrl": "https://radyo.yayindakiler.com:8022/stream"
+  },
+  {
+    "id": "adiyamankahtafm",
+    "name": "Adıyaman Kahta FM",
+    "category": "Yerel",
+    "city": "Adıyaman",
+    "streamUrl": "https://yayin.kahtafm967.com.tr/live"
+  },
+  {
+    "id": "adiyamanradyotek",
+    "name": "Adıyaman Radyo Tek",
+    "category": "Yerel",
+    "city": "Adıyaman",
+    "streamUrl": "https://radyo.yayindakiler.com:3102/;"
+  },
+  {
+    "id": "adiyamansahinfm",
+    "name": "Adıyaman Şahin FM",
+    "category": "Yerel",
+    "city": "Adıyaman",
+    "streamUrl": "https://stream.rcast.net/67503"
+  },
+  {
+    "id": "adyufmadiyamanuniversitesiradyosu",
+    "name": "ADYÜ FM – Adıyaman Üniversitesi Radyosu",
+    "category": "Yerel",
+    "city": "Adıyaman",
+    "streamUrl": "https://adyufm.adiyaman.edu.tr/yayin.ogg?"
+  },
+  {
+    "id": "mertfm",
+    "name": "Mert FM",
+    "category": "Yerel",
+    "city": "Adıyaman",
+    "streamUrl": "https://radyo.yayin.com.tr:5028/;"
+  },
+  {
+    "id": "afyonarmonifm",
+    "name": "Afyon Armoni Fm",
+    "category": "Yerel",
+    "city": "Afyonkarahisar",
+    "streamUrl": "https://radyo.yayindakiler.com:4084/;"
+  },
+  {
+    "id": "afyonradyotek",
+    "name": "Afyon Radyo Tek",
+    "category": "Yerel",
+    "city": "Afyonkarahisar",
+    "streamUrl": "https://radyo.yayindakiler.com:8004/stream?/;stream.mp3"
+  },
+  {
+    "id": "dinardostradyo",
+    "name": "Dinar Dost Radyo",
+    "category": "Yerel",
+    "city": "Afyonkarahisar",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8062/stream/;stream.mp3"
+  },
+  {
+    "id": "gunfmafyon",
+    "name": "Gün FM Afyon",
+    "category": "Yerel",
+    "city": "Afyonkarahisar",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8130/;"
+  },
+  {
+    "id": "radyokocatepe",
+    "name": "Radyo Kocatepe",
+    "category": "Yerel",
+    "city": "Afyonkarahisar",
+    "streamUrl": "https://radyo.aku.edu.tr/radyo?/;stream.mp3"
+  },
+  {
+    "id": "solmazfm",
+    "name": "Solmaz FM",
+    "category": "Yerel",
+    "city": "Afyonkarahisar",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8330/stream"
+  },
+  {
+    "id": "tutakfm",
+    "name": "Tutak FM",
+    "category": "Yerel",
+    "city": "Ağrı",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8004/stream?"
+  },
+  {
+    "id": "akgulfm",
+    "name": "Akgül FM",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://stream.turkiyeradyolari.com/akgulfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "aksarayinsesi",
+    "name": "Aksarayın Sesi",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8100/stream"
+  },
+  {
+    "id": "aksarayarradyo",
+    "name": "Aksaray Ar Radyo",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://radyo.yayindakiler.com:4036/;"
+  },
+  {
+    "id": "aksarayfm",
+    "name": "Aksaray FM",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9332/stream"
+  },
+  {
+    "id": "kentfmaksaray",
+    "name": "Kent FM Aksaray",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://uk20freenew.listen2myradio.com/live.mp3?typeportmount=s1_5035_stream_22613738"
+  },
+  {
+    "id": "radyomaviaksaray",
+    "name": "Radyo Mavi Aksaray",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://radyo.yayindakiler.com:4026/;"
+  },
+  {
+    "id": "radyo68",
+    "name": "Radyo 68",
+    "category": "Yerel",
+    "city": "Aksaray",
+    "streamUrl": "https://radyo.yayindakiler.com:4022/;"
+  },
+  {
+    "id": "amasyaartfm",
+    "name": "Amasya Art FM",
+    "category": "Yerel",
+    "city": "Amasya",
+    "streamUrl": "https://yayin1.canlitv.fun:8014/stream?/;stream.mp3"
+  },
+  {
+    "id": "amasyaesintifm",
+    "name": "Amasya Esinti FM",
+    "category": "Yerel",
+    "city": "Amasya",
+    "streamUrl": "https://stream.zeno.fm/yzg9n0sma8zuv?/;stream.mp3"
+  },
+  {
+    "id": "amasyafm",
+    "name": "Amasya FM",
+    "category": "Yerel",
+    "city": "Amasya",
+    "streamUrl": "https://amasyafm.ozelip.com:8022/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyohayatamasya",
+    "name": "Radyo Hayat Amasya",
+    "category": "Yerel",
+    "city": "Amasya",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7059/stream?"
+  },
+  {
+    "id": "silafm",
+    "name": "Sıla FM",
+    "category": "Yerel",
+    "city": "Amasya",
+    "streamUrl": "https://radyo.yayin.com.tr:4164/;"
+  },
+  {
+    "id": "ankararadyobanko",
+    "name": "Ankara Radyo Banko",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.netradyom.com/listen/radyobanko/radio.mp3/;stream.mp3"
+  },
+  {
+    "id": "ankararadyobeyaz",
+    "name": "Ankara Radyo Beyaz",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://radyo.normyazilim.com:8030/radio.mp3/;stream.mp3"
+  },
+  {
+    "id": "ankararadyoozgur",
+    "name": "Ankara Radyo Özgür",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://radyoozgur.kesintisizyayin.com:9898/;"
+  },
+  {
+    "id": "askfm",
+    "name": "Aşk Fm",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.netradyom.com/radio/8000/radio.mp3?/;stream.mp3"
+  },
+  {
+    "id": "avrasyaturk1071ankara",
+    "name": "Avrasya Türk 107.1 Ankara",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://sslyayin.netyayin.net:10909/;/;stream.mp3"
+  },
+  {
+    "id": "heartfm",
+    "name": "Heart FM",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://live.heartfm.com.tr/listen/heart_fm/128.aac?/;stream.mp3"
+  },
+  {
+    "id": "imajpop",
+    "name": "İmaj Pop",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.netradyom.com/listen/imajpop/radio.mp3"
+  },
+  {
+    "id": "karadenizradyo",
+    "name": "Karadeniz Radyo",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KARADENIZ128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "maxfm",
+    "name": "Max Fm",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://maxfm.radyotvonline.net/stream/164/;stream.mp3"
+  },
+  {
+    "id": "radioatilim",
+    "name": "Radio Atılım",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://listen.powerapp.com.tr/radyoatilim/mpeg/icecast.audio?"
+  },
+  {
+    "id": "radyoankarahavalari",
+    "name": "Radyo Ankara Havaları",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8"
+  },
+  {
+    "id": "radyobaskent",
+    "name": "Radyo Başkent",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://radyo.radyoimza.com/8066/stream"
+  },
+  {
+    "id": "radyoharmanfm",
+    "name": "Radyo Harman FM",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://free.rcast.net/200259?/;stream.mp3"
+  },
+  {
+    "id": "radyohedef",
+    "name": "Radyo Hedef",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.rcast.net/200299"
+  },
+  {
+    "id": "radyoilef",
+    "name": "Radyo İlef",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://radyoilef.ankara.edu.tr/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyokentfm",
+    "name": "Radyo Kent FM",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://live.sinirsizhost.com/8024/stream?"
+  },
+  {
+    "id": "radyomegasite",
+    "name": "Radyo Megasite",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.netradyom.com:7120/stream"
+  },
+  {
+    "id": "radyoodtu",
+    "name": "Radyo ODTÜ",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.radyoodtu.com.tr/canli;/;stream.mp3"
+  },
+  {
+    "id": "radyoostim",
+    "name": "Radyo Ostim",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://stream.netradyom.com/radio/8010/radio.mp3"
+  },
+  {
+    "id": "radyosesankara",
+    "name": "Radyo Ses Ankara",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://radyo.normyazilim.com:8020/radio.mp3/;stream.mp3"
+  },
+  {
+    "id": "radyotrafikankara",
+    "name": "Radyo Trafik Ankara",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://wowza1.radyotvonline.com/saran/radyotrafikankara.stream/playlist.m3u8"
+  },
+  {
+    "id": "radyotuzgolu",
+    "name": "Radyo Tuzgölü",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://radyo.yayin.com.tr:5870/;"
+  },
+  {
+    "id": "radyo7ankarahavalari",
+    "name": "Radyo 7 Ankara Havaları",
+    "category": "Yerel",
+    "city": "Ankara",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8"
+  },
+  {
+    "id": "alanyafm",
+    "name": "Alanya FM",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://alanyafm.80.yayin.com.tr"
+  },
+  {
+    "id": "alanyagofm",
+    "name": "Alanya GO FM",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://listen3.myradio24.com/95703?/;stream.mp3"
+  },
+  {
+    "id": "antalyasidefm",
+    "name": "Antalya Side FM",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://sslyayin.netyayin.net/8155/stream/;stream.mp3"
+  },
+  {
+    "id": "artfmantalya",
+    "name": "Art FM Antalya",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://anadolu.liderhost.com.tr/9338/stream/;stream.mp3"
+  },
+  {
+    "id": "nesterradyo",
+    "name": "Neşter Radyo",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://sslyayin.netyayin.net:10929/stream"
+  },
+  {
+    "id": "olayfm",
+    "name": "Olay FM",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://netyayin.jsproduksiyon.com:9010/olayfm"
+  },
+  {
+    "id": "radyoakdeniz",
+    "name": "Radyo Akdeniz",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://yayin.radyoakdeniz.com/9470/stream"
+  },
+  {
+    "id": "radyoantalya",
+    "name": "Radyo Antalya",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://sslyayin.netyayin.net:8036/stream/;stream.mp3"
+  },
+  {
+    "id": "radyomanavgat",
+    "name": "Radyo Manavgat",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://sslyayin.netyayin.net/8355/stream/;stream.mp3"
+  },
+  {
+    "id": "radyonester",
+    "name": "Radyo Neşter",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://live.sinirsizhost.com/8026/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyotimealanya",
+    "name": "Radyo Time Alanya",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/alanyaradyotime/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyov",
+    "name": "Radyo V",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://edge1.socialsmart.tv/vtvradyo/bant1/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "universitefm",
+    "name": "Üniversite FM",
+    "category": "Yerel",
+    "city": "Antalya",
+    "streamUrl": "https://listen.powerapp.com.tr/unifm/mpeg/icecast.audio?"
+  },
+  {
+    "id": "radyo08",
+    "name": "Radyo 08",
+    "category": "Yerel",
+    "city": "Artvin",
+    "streamUrl": "https://sslyayin.netyayin.net/radyo08/stream"
+  },
+  {
+    "id": "aydinradyoflas",
+    "name": "Aydın Radyo Flaş",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://radyo.yayindakiler.com:4096/;"
+  },
+  {
+    "id": "aydinradyomega",
+    "name": "Aydın Radyo Mega",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyomegafm105/stream?/;stream.mp3"
+  },
+  {
+    "id": "kusadasi105fm",
+    "name": "Kuşadası 105 FM",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://kusadasi105fm.com/uploads/mp3/track_698467692df5a.mp3"
+  },
+  {
+    "id": "maratonfm",
+    "name": "Maraton FM",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://radyo.yayin.com.tr:5178/;"
+  },
+  {
+    "id": "radyoada",
+    "name": "Radyo Ada",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://radyo.yayin.com.tr:4038"
+  },
+  {
+    "id": "radyoguven",
+    "name": "Radyo Güven",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://radyo.yayin.com.tr:4098/;"
+  },
+  {
+    "id": "radyomegafm105",
+    "name": "Radyo Mega FM 105",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9464/stream"
+  },
+  {
+    "id": "radyoozden",
+    "name": "Radyo Özden",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://wowza1.radyotvonline.com/shoutcast/radyoozden.stream/chunklist_w994216138.m3u8"
+  },
+  {
+    "id": "radyo9",
+    "name": "Radyo 9",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://radyo.yayin.com.tr:4010/;"
+  },
+  {
+    "id": "sokeradyotempo",
+    "name": "Söke Radyo Tempo",
+    "category": "Yerel",
+    "city": "Aydın",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyotempo/stream?/;stream.mp3"
+  },
+  {
+    "id": "balikesirradyo10",
+    "name": "Balıkesir Radyo 10",
+    "category": "Yerel",
+    "city": "Balıkesir",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9362/stream"
+  },
+  {
+    "id": "balikesirsesradyo",
+    "name": "Balıkesir Ses Radyo",
+    "category": "Yerel",
+    "city": "Balıkesir",
+    "streamUrl": "http://sesradyo.ozelip.com/9350/stream.mp3"
+  },
+  {
+    "id": "karesiradyo",
+    "name": "Karesi Radyo",
+    "category": "Yerel",
+    "city": "Balıkesir",
+    "streamUrl": "https://stream.turkiyeradyolari.com/karesiradyo/stream/;stream.mp3"
+  },
+  {
+    "id": "korfezfm",
+    "name": "Körfez FM",
+    "category": "Yerel",
+    "city": "Balıkesir",
+    "streamUrl": "https://dinle.korfezfm.com/9954/stream?"
+  },
+  {
+    "id": "radyovenus",
+    "name": "Radyo Venüs",
+    "category": "Yerel",
+    "city": "Balıkesir",
+    "streamUrl": "https://stream2.rtvtakip.com:7005/;stream.mp3"
+  },
+  {
+    "id": "sevradyo",
+    "name": "Sev Radyo",
+    "category": "Yerel",
+    "city": "Balıkesir",
+    "streamUrl": "https://sevradyo.com/uploads/mp3/track_698467692df5a.mp3"
+  },
+  {
+    "id": "radyo74bartinfm",
+    "name": "Radyo 74 Bartın FM",
+    "category": "Yerel",
+    "city": "Bartın",
+    "streamUrl": "https://radyo.yayin.com.tr:5918/;"
+  },
+  {
+    "id": "batmansuperfm",
+    "name": "Batman Süper FM",
+    "category": "Yerel",
+    "city": "Batman",
+    "streamUrl": "https://radyo.yayindakiler.com:4090/;"
+  },
+  {
+    "id": "karmaturk",
+    "name": "Karma Türk",
+    "category": "Yerel",
+    "city": "Bayburt",
+    "streamUrl": "https://yayin.radyomadyo.com:8006/stream"
+  },
+  {
+    "id": "unifm",
+    "name": "Üni FM",
+    "category": "Yerel",
+    "city": "Bayburt",
+    "streamUrl": "https://unifmcom.80.yayin.com.tr/;type=mp3"
+  },
+  {
+    "id": "bilecikfm",
+    "name": "Bilecik FM",
+    "category": "Yerel",
+    "city": "Bilecik",
+    "streamUrl": "https://bilecikfm.kesintisizyayin.com:9980/;"
+  },
+  {
+    "id": "bingolfm",
+    "name": "Bingöl FM",
+    "category": "Yerel",
+    "city": "Bingöl",
+    "streamUrl": "https://radyo.yayin.com.tr:8012/stream?"
+  },
+  {
+    "id": "golradyo",
+    "name": "Göl Radyo",
+    "category": "Yerel",
+    "city": "Bingöl",
+    "streamUrl": "https://stream.turkiyeradyolari.com/8290/stream"
+  },
+  {
+    "id": "radyoazelya",
+    "name": "Radyo Azelya",
+    "category": "Yerel",
+    "city": "Bingöl",
+    "streamUrl": "https://stream.turkiyeradyolari.com/8010/stream"
+  },
+  {
+    "id": "radyo13tatvan",
+    "name": "Radyo 13 Tatvan",
+    "category": "Yerel",
+    "city": "Bitlis",
+    "streamUrl": "https://radyo.yayindakiler.com:3050/;"
+  },
+  {
+    "id": "radyoyanki",
+    "name": "Radyo Yankı",
+    "category": "Yerel",
+    "city": "Bolu",
+    "streamUrl": "https://radyoyanki.ozelip.com/9918/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyo14geredefm",
+    "name": "RADYO 14 (Gerede Fm)",
+    "category": "Yerel",
+    "city": "Bolu",
+    "streamUrl": "https://radyo.yayin.com.tr:4104/;"
+  },
+  {
+    "id": "bursadabugunradyo",
+    "name": "Bursada Bugün Radyo",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://radyo.bursadabugun.com/stream?/;stream.mp3"
+  },
+  {
+    "id": "bursakaradenizfm",
+    "name": "Bursa Karadeniz FM",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8168/stream"
+  },
+  {
+    "id": "bursaradyodeniz",
+    "name": "Bursa Radyo Deniz",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com/denizfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "bursaradyogunes",
+    "name": "Bursa Radyo Güneş",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9390/stream?/;stream.mp3"
+  },
+  {
+    "id": "bursaradyosampiyon",
+    "name": "Bursa Radyo Şampiyon",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://radyo.yayin.com.tr:4106/;"
+  },
+  {
+    "id": "bursaradyovenus",
+    "name": "Bursa Radyo Venüs",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://yayin.radyovenus.com.tr:3416/;"
+  },
+  {
+    "id": "dostfmbursa",
+    "name": "Dost Fm Bursa",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com/dostfmbursa/stream?/;stream.mp3"
+  },
+  {
+    "id": "gencsesfm",
+    "name": "Genç Ses FM",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8008/stream"
+  },
+  {
+    "id": "radyoaktif",
+    "name": "Radyo Aktif",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://hearthis.at/radyoaktif/mehmet-ali-doenmez-stuedyo-konuk-15.05.2025/stream.mp3?referer=&s=eDo&t=1782631805"
+  },
+  {
+    "id": "radyoaktifbursa",
+    "name": "Radyo Aktif Bursa",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyoaktif/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyobu",
+    "name": "Radyo Bu",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://radyo.yayindakiler.com:8006/stream"
+  },
+  {
+    "id": "radyogencses",
+    "name": "Radyo Genç Ses",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com/gencsesfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyogunes",
+    "name": "Radyo Güneş",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9390/stream"
+  },
+  {
+    "id": "radyoline",
+    "name": "Radyo Line",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://online.radioline.fm:8443/stream"
+  },
+  {
+    "id": "radyonida",
+    "name": "Radyo Nida",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://anadolu.liderhost.com.tr/8106/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyosbursa",
+    "name": "Radyo S Bursa",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "http://icecast.netmedya.net:80/kupefm"
+  },
+  {
+    "id": "radyo16",
+    "name": "Radyo 16",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://radyo.yayin.com.tr:6038/;"
+  },
+  {
+    "id": "uludagfm",
+    "name": "Uludağ FM",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://hearthis.at/uludagfm/live/stream.mp3?referer=&s=CPq&t=1786998941"
+  },
+  {
+    "id": "1001fmbursa",
+    "name": "1001 Fm Bursa",
+    "category": "Yerel",
+    "city": "Bursa",
+    "streamUrl": "https://radyo.yayin.com.tr:1055/;type=mp3"
+  },
+  {
+    "id": "bigafm",
+    "name": "Biga FM",
+    "category": "Yerel",
+    "city": "Çanakkale",
+    "streamUrl": "https://radyo.yayin.com.tr:5896/;"
+  },
+  {
+    "id": "bogazfm",
+    "name": "Boğaz FM",
+    "category": "Yerel",
+    "city": "Çanakkale",
+    "streamUrl": "https://radyo.yayin.com.tr:5938/;"
+  },
+  {
+    "id": "canakkalecanfm",
+    "name": "Çanakkale Çan Fm",
+    "category": "Yerel",
+    "city": "Çanakkale",
+    "streamUrl": "https://stream.turkiyeradyolari.com/canfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "kampusfm",
+    "name": "Kampüs FM",
+    "category": "Yerel",
+    "city": "Çanakkale",
+    "streamUrl": "https://listen.powerapp.com.tr/kampusfm/mpeg/icecast.audio?"
+  },
+  {
+    "id": "radyopegaibiga",
+    "name": "Radyo Pegai Biga",
+    "category": "Yerel",
+    "city": "Çanakkale",
+    "streamUrl": "https://radyo2.fkbs.com.tr:8016/stream"
+  },
+  {
+    "id": "corumcagrifm",
+    "name": "Çorum Çağrı FM",
+    "category": "Yerel",
+    "city": "Çorum",
+    "streamUrl": "https://stream.turkiyeradyolari.com/cagrifm/stream?/;stream.mp3"
+  },
+  {
+    "id": "corumradyomelodi",
+    "name": "Çorum Radyo Melodi",
+    "category": "Yerel",
+    "city": "Çorum",
+    "streamUrl": "https://radyo1.radyo-dinle.tc:8196/stream?"
+  },
+  {
+    "id": "denizliartfm",
+    "name": "Denizli Art FM",
+    "category": "Yerel",
+    "city": "Denizli",
+    "streamUrl": "https://sslyayin.netyayin.net/denizliartfm/stream/;stream.mp3"
+  },
+  {
+    "id": "denizlidostlarfm",
+    "name": "Denizli Dostlar FM",
+    "category": "Yerel",
+    "city": "Denizli",
+    "streamUrl": "https://radyo.yayin.com.tr:5114/;"
+  },
+  {
+    "id": "denizliradyoses",
+    "name": "Denizli Radyo Ses",
+    "category": "Yerel",
+    "city": "Denizli",
+    "streamUrl": "https://radyoses.ozelip.com/9300/stream?"
+  },
+  {
+    "id": "gurbetcifm",
+    "name": "Gurbetçi FM",
+    "category": "Yerel",
+    "city": "Denizli",
+    "streamUrl": "https://live.radyositesihazir.com/8062/stream?/;stream.mp3"
+  },
+  {
+    "id": "kentdeharadyo",
+    "name": "Kent Deha Radyo",
+    "category": "Yerel",
+    "city": "Denizli",
+    "streamUrl": "https://ip1.ozelip.com/8026/stream?"
+  },
+  {
+    "id": "diyarbakircanradyo",
+    "name": "Diyarbakır Can Radyo",
+    "category": "Yerel",
+    "city": "Diyarbakır",
+    "streamUrl": "https://radyo.yayindakiler.com:2028/;"
+  },
+  {
+    "id": "dogan21fm",
+    "name": "Doğan 21 FM",
+    "category": "Yerel",
+    "city": "Diyarbakır",
+    "streamUrl": "https://radyo.yayindakiler.com:3024/;"
+  },
+  {
+    "id": "nurradyo",
+    "name": "Nur Radyo",
+    "category": "Yerel",
+    "city": "Diyarbakır",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9442/stream"
+  },
+  {
+    "id": "vengradyo",
+    "name": "Veng Radyo",
+    "category": "Yerel",
+    "city": "Diyarbakır",
+    "streamUrl": "https://live.radyo.in/8012/stream?"
+  },
+  {
+    "id": "edirnekesanfm",
+    "name": "Edirne Keşan FM",
+    "category": "Yerel",
+    "city": "Edirne",
+    "streamUrl": "https://sslyayin.netyayin.net/kesanfm/;stream.mp3"
+  },
+  {
+    "id": "edirneradyosu",
+    "name": "Edirne Radyo Su",
+    "category": "Yerel",
+    "city": "Edirne",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8022/stream?"
+  },
+  {
+    "id": "radyoak927",
+    "name": "Radyo Ak 92.7",
+    "category": "Yerel",
+    "city": "Edirne",
+    "streamUrl": "https://radyo.yayin.com.tr:8026/stream?"
+  },
+  {
+    "id": "radyomola",
+    "name": "Radyo Mola",
+    "category": "Yerel",
+    "city": "Edirne",
+    "streamUrl": "https://radyo.yayindakiler.com:2018/;"
+  },
+  {
+    "id": "elazigezgiradyo",
+    "name": "Elazığ Ezgi Radyo",
+    "category": "Yerel",
+    "city": "Elazığ",
+    "streamUrl": "http://sslyayin.netyayin.net:1782/stream"
+  },
+  {
+    "id": "elazigradyohazar",
+    "name": "Elazığ Radyo Hazar",
+    "category": "Yerel",
+    "city": "Elazığ",
+    "streamUrl": "https://radyo.yayin.com.tr:8286/stream?"
+  },
+  {
+    "id": "ezgiradyo",
+    "name": "Ezgi Radyo",
+    "category": "Yerel",
+    "city": "Elazığ",
+    "streamUrl": "https://yayin.netyayin.net:1782/stream"
+  },
+  {
+    "id": "firatfm",
+    "name": "Fırat FM",
+    "category": "Yerel",
+    "city": "Elazığ",
+    "streamUrl": "https://yayin.firatfm.com/firatfm/stream?ver=272328"
+  },
+  {
+    "id": "fm23elazig",
+    "name": "FM 23 Elazığ",
+    "category": "Yerel",
+    "city": "Elazığ",
+    "streamUrl": "https://radyo.yayin.com.tr:8280/stream/1/?icy=http/;stream.mp3"
+  },
+  {
+    "id": "radyokulupelazig",
+    "name": "Radyo Kulüp Elazığ",
+    "category": "Yerel",
+    "city": "Elazığ",
+    "streamUrl": "https://radyo.yayin.com.tr:8282/stream?/;stream.mp3"
+  },
+  {
+    "id": "cemradyo",
+    "name": "Cem Radyo",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://erzincan.80.yayin.com.tr/;*.mp3"
+  },
+  {
+    "id": "erzincandostradyo",
+    "name": "Erzincan Dost Radyo",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://radyo.yayindakiler.com:3156/;"
+  },
+  {
+    "id": "erzincanradyocem",
+    "name": "Erzincan Radyo Cem",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://erzincan.80.yayin.com.tr/stream/1/?icy=http/;stream.mp3"
+  },
+  {
+    "id": "erzincanradyotek",
+    "name": "Erzincan Radyo Tek",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://radyo.yayindakiler.com:4202/;"
+  },
+  {
+    "id": "erzincanradyo2000",
+    "name": "Erzincan Radyo 2000",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://radyo.yayindakiler.com:3030/;"
+  },
+  {
+    "id": "incitekfm",
+    "name": "İnci Tek FM",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8250/stream"
+  },
+  {
+    "id": "radyotek",
+    "name": "Radyo Tek",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://streamtr.turkiyeradyolari.com/15094/;"
+  },
+  {
+    "id": "radyotimeturk",
+    "name": "Radyo Timetürk",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9426/stream"
+  },
+  {
+    "id": "timeturkerzincan",
+    "name": "Time Türk Erzincan",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://radyo.yayindakiler.com:4195/;"
+  },
+  {
+    "id": "erzurumimajfm",
+    "name": "Erzurum İmaj Fm",
+    "category": "Yerel",
+    "city": "Erzurum",
+    "streamUrl": "https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3"
+  },
+  {
+    "id": "biberfm",
+    "name": "Biber FM",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "http://radyo.yayindakiler.com:3925/;stream"
+  },
+  {
+    "id": "eskisehirtemporadyo",
+    "name": "Eskişehir Tempo Radyo",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "https://stream.zeno.fm/3xufd3htcejuv?"
+  },
+  {
+    "id": "eskisehiryunusfm",
+    "name": "Eskişehir Yunus FM",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "https://radyoplayer.net/listen/fd21667a7c51c250be770210c921676f?/;stream.mp3"
+  },
+  {
+    "id": "radyoestu",
+    "name": "Radyo ESTÜ",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8024/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoses",
+    "name": "Radyo Ses",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "https://radyoses.radyotvonline.net:8096/stream"
+  },
+  {
+    "id": "radyoseseskisehir",
+    "name": "Radyo Ses Eskişehir",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "https://radyoses.radyotvonline.net:8095/stream?/;stream.mp3"
+  },
+  {
+    "id": "yunusfm",
+    "name": "Yunus FM",
+    "category": "Yerel",
+    "city": "Eskişehir",
+    "streamUrl": "https://yunusfm.kesintisizyayin.com:7350/stream"
+  },
+  {
+    "id": "davetradyo",
+    "name": "Davet Radyo",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://stream.radiojar.com/ggu0fd6qu2wtv?"
+  },
+  {
+    "id": "fistikradyoveradyo",
+    "name": "FISTIK RADYO (Ve Radyo)",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://sslyayin.netyayin.net:8072/stream"
+  },
+  {
+    "id": "gaziantepnizipradyo",
+    "name": "Gaziantep Nizip Radyo",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://streamtr.turkiyeradyolari.com/8034/;"
+  },
+  {
+    "id": "ihyafmgaziantep",
+    "name": "İhya FM Gaziantep",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://radyo.yayin.com.tr:2727/;"
+  },
+  {
+    "id": "kilimradyo",
+    "name": "Kilim Radyo",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://sslyayin.netyayin.net:10946/stream"
+  },
+  {
+    "id": "radyofistikveradyo",
+    "name": "Radyo Fıstık (Ve Radyo)",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://stream.turkiyeradyolari.com/fistikradyo/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyokilim",
+    "name": "Radyo Kilim",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://sslyayin.netyayin.net/2727/stream/;stream.mp3"
+  },
+  {
+    "id": "radyosirinnar",
+    "name": "Radyo Şirinnar",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8120/stream"
+  },
+  {
+    "id": "radyozeugma",
+    "name": "Radyo Zeugma",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8182/stream"
+  },
+  {
+    "id": "safakfm",
+    "name": "Şafak FM",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://yayin2.canliyayin.org:10970/;"
+  },
+  {
+    "id": "sirinnarfm",
+    "name": "Şirinnar FM",
+    "category": "Yerel",
+    "city": "Gaziantep",
+    "streamUrl": "https://stream.turkiyeradyolari.com/sirinnarfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "flashfm",
+    "name": "Flash FM",
+    "category": "Yerel",
+    "city": "Giresun",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9430/stream"
+  },
+  {
+    "id": "giresunfm1025",
+    "name": "Giresun FM 102.5",
+    "category": "Yerel",
+    "city": "Giresun",
+    "streamUrl": "https://sslyayin.netyayin.net/2828/stream/;stream.mp3"
+  },
+  {
+    "id": "giresunradyoflash",
+    "name": "Giresun Radyo Flash",
+    "category": "Yerel",
+    "city": "Giresun",
+    "streamUrl": "https://sslyayin.netyayin.net/flashfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "mercanfm",
+    "name": "Mercan FM",
+    "category": "Yerel",
+    "city": "Giresun",
+    "streamUrl": "https://mercanfm.ozelip.com.tr:10975/stream?"
+  },
+  {
+    "id": "hatayasyaradyo",
+    "name": "Hatay Asya Radyo",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://sslyayin.netyayin.net/9850/stream?/;stream.mp3"
+  },
+  {
+    "id": "hataymaviradyo",
+    "name": "Hatay Mavi Radyo",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://sslyayin.netyayin.net:10901/stream"
+  },
+  {
+    "id": "hataymelodifm",
+    "name": "Hatay Melodi FM",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://radyomelodi.80.yayin.com.tr/;/;stream.mp3"
+  },
+  {
+    "id": "hataytempofm",
+    "name": "Hatay Tempo FM",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://sslyayin.netyayin.net/tempo/stream?/;stream.mp3"
+  },
+  {
+    "id": "megaradyoiskenderun",
+    "name": "Mega Radyo İskenderun",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://megaradyoiskenderun.ozelip.com/8024/stream"
+  },
+  {
+    "id": "megard",
+    "name": "Mega Rd",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://dinle.megaradyoiskenderun.com/8024/stream"
+  },
+  {
+    "id": "radyoakdenizfmhatay",
+    "name": "Radyo Akdeniz FM Hatay",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://sslyayin.netyayin.net/hatayakdenizfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "vivaldifm",
+    "name": "Vivaldi FM",
+    "category": "Yerel",
+    "city": "Hatay",
+    "streamUrl": "https://sslyayin.netyayin.net/3133/stream/;stream.mp3"
+  },
+  {
+    "id": "igdirfm",
+    "name": "Iğdır FM",
+    "category": "Yerel",
+    "city": "Iğdır",
+    "streamUrl": "https://radyo.yayindakiler.com:4158/;"
+  },
+  {
+    "id": "arkadasfm",
+    "name": "Arkadaş FM",
+    "category": "Yerel",
+    "city": "Isparta",
+    "streamUrl": "https://radyo.yayindakiler.com:4134/;"
+  },
+  {
+    "id": "radyodilaraisparta",
+    "name": "Radyo Dilara Isparta",
+    "category": "Yerel",
+    "city": "Isparta",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyodilara/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyosdu",
+    "name": "Radyo SDÜ",
+    "category": "Yerel",
+    "city": "Isparta",
+    "streamUrl": "https://sslyayin.netyayin.net/radyosdu/stream?/;stream.mp3"
+  },
+  {
+    "id": "romantiksesisparta",
+    "name": "Romantik Ses Isparta",
+    "category": "Yerel",
+    "city": "Isparta",
+    "streamUrl": "http://radyo1.radyo-dinle.tc:8062/;"
+  },
+  {
+    "id": "abcclassic2fm",
+    "name": "ABC Classic 2 FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8"
+  },
+  {
+    "id": "acikradyo",
+    "name": "Açık Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.34bit.net/ar.aac"
+  },
+  {
+    "id": "akraradyo",
+    "name": "Akra Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://cdn3.akradyo.net/akracanli2/_definst_/livestream_aac/playlist.m3u8"
+  },
+  {
+    "id": "alevinsesiradyosu",
+    "name": "Alev’in Sesi Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8160/stream?"
+  },
+  {
+    "id": "amedradyo",
+    "name": "Amed Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7060/stream?"
+  },
+  {
+    "id": "arabeskradyo",
+    "name": "Arabesk Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyoarabesk.com.tr:8000/stream?"
+  },
+  {
+    "id": "asrfm",
+    "name": "Asr FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:4072/;"
+  },
+  {
+    "id": "babaradyo1056",
+    "name": "Baba Radyo 105.6",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://officialbabaradyo.radyotvonline.net/babaofficial?/;stream.mp3"
+  },
+  {
+    "id": "babyjoy",
+    "name": "Baby Joy",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "bafrabarisfm",
+    "name": "Bafra Barış FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://barisfm.ozelip.com:9588/;"
+  },
+  {
+    "id": "baskaradyo",
+    "name": "Başka Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BASKA128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "bauradyo",
+    "name": "BAU Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8106/stream?/;stream.mp3"
+  },
+  {
+    "id": "bayramfm",
+    "name": "Bayram FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net/3442/strem"
+  },
+  {
+    "id": "beratfm",
+    "name": "Berat FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://beratfm.80.yayin.com.tr/;"
+  },
+  {
+    "id": "bestofnumber1",
+    "name": "Best of Number 1",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/29_Number1_BEST_OF.stream/playlist.m3u8"
+  },
+  {
+    "id": "bizimfmsile",
+    "name": "Bizim FM Şile",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9300/stream"
+  },
+  {
+    "id": "bizimillerradyo",
+    "name": "Bizim İller Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:4078/;"
+  },
+  {
+    "id": "bizimradyo",
+    "name": "Bizim Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ip132.ozelip.com:7017/stream?"
+  },
+  {
+    "id": "bloomberghtradyo",
+    "name": "Bloomberg HT Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo?/;stream.mp3"
+  },
+  {
+    "id": "bluekaradenizradyo",
+    "name": "Blue Karadeniz Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net/bluekaradeniz/stream?/;stream.mp3"
+  },
+  {
+    "id": "cgtnturk",
+    "name": "CGTN Türk",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://criturk.radyotvonline.net/criturk?/;stream.mp3"
+  },
+  {
+    "id": "dalkasfm",
+    "name": "Dalkas FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.radiojar.com/pr9r38w802hvv?rand=867135/;stream.mp3"
+  },
+  {
+    "id": "damarturkfm",
+    "name": "Damar Türk FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.radyositesihazir.com/7000/stream/;stream.mp3"
+  },
+  {
+    "id": "dancefmkktc",
+    "name": "Dance FM – KKTC",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.enerjiplay.com/stream/dancefm?/;stream.mp3"
+  },
+  {
+    "id": "divrigifm",
+    "name": "Divriği FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:7070//stream"
+  },
+  {
+    "id": "diyanetkuranradyosu",
+    "name": "Diyanet Kur’an Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8"
+  },
+  {
+    "id": "dolunayfm",
+    "name": "Dolunay FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin2.canliyayin.org:10955/;stream/;stream.mp3"
+  },
+  {
+    "id": "dreamturk",
+    "name": "Dream Türk",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.duhnet.tv/dreamturk?/;stream.mp3"
+  },
+  {
+    "id": "efkarfm",
+    "name": "Efkar FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/EFKAR128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "egoradyo",
+    "name": "EGO Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radio.guventechnology.com/9372/stream?/;stream.mp3"
+  },
+  {
+    "id": "elbistanradyoumut",
+    "name": "Elbistan Radyo Umut",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin2.canliyayin.org:10953/;/;stream.mp3"
+  },
+  {
+    "id": "ercisfm",
+    "name": "Erciş FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://anadolu.liderhost.com.tr:10970/stream?"
+  },
+  {
+    "id": "ereglifm",
+    "name": "Ereğli FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:3000/;"
+  },
+  {
+    "id": "eregligencfm",
+    "name": "Ereğli Genç FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ip232.radyotelekom.com.tr:8368/stream?"
+  },
+  {
+    "id": "erkamradyo",
+    "name": "Erkam Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://api-tv5.yayin.com.tr:8002/mp3?/;stream.mp3"
+  },
+  {
+    "id": "evrenselfm",
+    "name": "Evrensel FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://evrenselfm.ozelip.com.tr/9996/stream?/;stream.mp3"
+  },
+  {
+    "id": "fenomenafro",
+    "name": "Fenomen Afro",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://rdfenlive.mediatriple.net/fenomen/fenomenafro/playlist.m3u8"
+  },
+  {
+    "id": "fenomenakustik",
+    "name": "Fenomen Akustik",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.radyofenomen.com/fenomenakustik/abr/playlist.m3u8"
+  },
+  {
+    "id": "fenomendans",
+    "name": "Fenomen Dans",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://rdfenlive.mediatriple.net/fenomen/fenomendans/playlist.m3u8"
+  },
+  {
+    "id": "fenomenkpop",
+    "name": "Fenomen K-Pop",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.radyofenomen.com/fenomenkpop/abr/playlist.m3u8"
+  },
+  {
+    "id": "fenomenpop",
+    "name": "Fenomen Pop",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.radyofenomen.com/fenomenpop/abr/playlist.m3u8"
+  },
+  {
+    "id": "fgslow",
+    "name": "FG Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/fgslow?/;stream.mp3"
+  },
+  {
+    "id": "fgturkradyo",
+    "name": "FG Türk Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/fgturk?/;stream.mp3"
+  },
+  {
+    "id": "gebzefm",
+    "name": "Gebze FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eminmisin.radyodinle.stream/9530/stream?/;stream.mp3"
+  },
+  {
+    "id": "gencliginsesiradyosu",
+    "name": "Gençliğin Sesi Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8204/stream?/;stream.mp3"
+  },
+  {
+    "id": "genclikradyosu",
+    "name": "Gençlik Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://gsbradyo.ercdn.net/gsbradyo/gsbradyo.m3u8"
+  },
+  {
+    "id": "gercekradyo",
+    "name": "Gerçek Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:9590/stream"
+  },
+  {
+    "id": "greatesthitsofalltime",
+    "name": "Greatest Hits of All Time",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_EN128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "haberturkradyo",
+    "name": "Habertürk Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://haberturkradyo.radyotvonline.net/haberturkradyo?/;stream.mp3"
+  },
+  {
+    "id": "halkradyo",
+    "name": "Halk Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyoplayer.net/listen/9cab511b4928be14413852bd0d8e8c23?"
+  },
+  {
+    "id": "hitradyo",
+    "name": "Hit Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3?/;stream.mp3"
+  },
+  {
+    "id": "istanbulunsesiradyosu",
+    "name": "İstanbulun Sesi Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:9180/stream?/;stream.mp3"
+  },
+  {
+    "id": "istanbulfm",
+    "name": "İstanbul FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8"
+  },
+  {
+    "id": "istanbulfmakustik",
+    "name": "İstanbul FM Akustik",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8"
+  },
+  {
+    "id": "istanbulfmalaturka",
+    "name": "İstanbul FM Alaturka",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8"
+  },
+  {
+    "id": "istanbulfmfantezi",
+    "name": "İstanbul FM Fantezi",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8"
+  },
+  {
+    "id": "istanbulfmnostalji",
+    "name": "İstanbul FM Nostalji",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/playlist.m3u8"
+  },
+  {
+    "id": "istanbulfmslow",
+    "name": "İstanbul FM Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8"
+  },
+  {
+    "id": "istanbulkupefm",
+    "name": "İstanbul Küpe FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://icecast.netmedya.net/kupefm?/;stream.mp3"
+  },
+  {
+    "id": "joyjazz",
+    "name": "Joy Jazz",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_JAZZ128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "joyturkakustik",
+    "name": "Joy Türk Akustik",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "joyturkrock",
+    "name": "Joy Türk Rock",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "karadenizakustikfm",
+    "name": "Karadeniz Akustik FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://karadenizakustik.radyotvonline.net/;stream.mp3"
+  },
+  {
+    "id": "karmaturkslow",
+    "name": "Karma Türk Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:8004/stream"
+  },
+  {
+    "id": "kgrtfm",
+    "name": "Kgrt FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net/7042/stream/;stream.mp3"
+  },
+  {
+    "id": "kissfm",
+    "name": "Kiss FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://kiss.radyotvonline.net/kissfm?/;stream.mp3"
+  },
+  {
+    "id": "kissturk",
+    "name": "Kiss Türk",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "http://kiss.radyotvonline.net/kissturk"
+  },
+  {
+    "id": "klasikhome",
+    "name": "Klasik Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/klasikhome/playlist.m3u8"
+  },
+  {
+    "id": "kralpopradyo",
+    "name": "Kral Pop Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://dygedge.radyotvonline.net/kralpop/playlist.m3u8"
+  },
+  {
+    "id": "kuradyo",
+    "name": "KURadyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://s3.radio.co/sdbea8450c/listen?/;stream.mp3"
+  },
+  {
+    "id": "kpop",
+    "name": "K-Pop",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KPOP128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "ligradyo",
+    "name": "Lig Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ligradyo.radyotvonline.net"
+  },
+  {
+    "id": "literalradio",
+    "name": "Literal Radio",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "loungefm",
+    "name": "Lounge FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/loungefm?/;stream.mp3"
+  },
+  {
+    "id": "makamradyo",
+    "name": "Makam Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MAKAM128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "mazidenbirdemet",
+    "name": "Maziden Bir Demet",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/mazidenbirdemet/playlist.m3u8"
+  },
+  {
+    "id": "medyafm",
+    "name": "Medya FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.radyositesihazir.com/live"
+  },
+  {
+    "id": "melankolikhome",
+    "name": "Melankolik Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/melankolikhome/playlist.m3u8"
+  },
+  {
+    "id": "melodifmunye",
+    "name": "Melodi Fm Ünye",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.turkiyeradyolari.com/unyemelodifm/stream?/;stream.mp3"
+  },
+  {
+    "id": "meteorolojininsesi",
+    "name": "Meteorolojinin Sesi",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:6227/;"
+  },
+  {
+    "id": "metropolfm",
+    "name": "Metropol FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream2.rtvtakip.com:7034/;"
+  },
+  {
+    "id": "miskfm",
+    "name": "Misk FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://streamtr.turkiyeradyolari.com/8032/;stream"
+  },
+  {
+    "id": "moralfm",
+    "name": "Moral Fm",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream-51.zeno.fm/0cfiqwdkobavv?zs=RptTdDEHQ2Wej62cArILjQ/;stream.mp3"
+  },
+  {
+    "id": "muhtesemdortluradyosu",
+    "name": "Muhteşem Dörtlü Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7muhtesem4lu/playlist.m3u8"
+  },
+  {
+    "id": "nrkjazz",
+    "name": "NRK Jazz",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://nrk-live-radio-world.akamaized.net/jazz/muxed.m3u8?adap=audio&aco=aac"
+  },
+  {
+    "id": "nrkklasik",
+    "name": "NRK Klasik",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://nrk-live-radio-world.akamaized.net/klassisk/muxed.m3u8?adap=audio&aco=aac"
+  },
+  {
+    "id": "ntvsporradyo",
+    "name": "NTV Spor Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssldyg.radyotvonline.com/smil/smil:ntvspor.smil/playlist.m3u8"
+  },
+  {
+    "id": "numberoneturk",
+    "name": "Number One Türk",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/00_Number1_Turk_FM.stream/playlist.m3u8"
+  },
+  {
+    "id": "numberoneturkdamar",
+    "name": "Number One Türk Damar",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/20_Number1_Turk_Damar.stream/playlist.m3u8"
+  },
+  {
+    "id": "numberoneturkdoksanlar",
+    "name": "Number One Türk Doksanlar",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/04_Number1_Turk_90.stream/playlist.m3u8"
+  },
+  {
+    "id": "numberoneturkslow",
+    "name": "Number One Türk Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/03_Number1_Turk_Slow.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1classic",
+    "name": "Number 1 Classic",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/08_Number1_Classic.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1dance",
+    "name": "Number 1 Dance",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/06_Number1_Dance.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1deephouse",
+    "name": "Number 1 Deep House",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/09_Number1_Deephouse.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1disco",
+    "name": "Number 1 Disco",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/28_Number1_Disco.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1ellerhavaya",
+    "name": "Number 1 Eller Havaya",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/05_Number1_Turk_Eller_Havaya.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1ertugrulozkok",
+    "name": "Number 1 Ertuğrul Özkök",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/21_Number1_DJ_OZKOK.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1fm",
+    "name": "Number 1 Fm",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net//Number1Media/01_Number1Fm.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1greek",
+    "name": "Number 1 Greek",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/13_Number1_Greek.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1heart",
+    "name": "Number 1 Heart",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/10_Number1_Heart.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1jazz",
+    "name": "Number 1 Jazz",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/22_Number1_Jazz.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1lounge",
+    "name": "Number 1 Lounge",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/12_Number1_Lounge.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1rock",
+    "name": "Number 1 Rock",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/15_Number1_Rock.stream/playlist.m3u8"
+  },
+  {
+    "id": "number1rb",
+    "name": "Number 1 R&B",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/17_Number1_RnB.stream/playlist.m3u8"
+  },
+  {
+    "id": "odearadyo",
+    "name": "Odea Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ODEA128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "omuradyo",
+    "name": "OMÜ Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://omuradyo.ozelip.com/8042/stream?/;stream.mp3"
+  },
+  {
+    "id": "ozelfm",
+    "name": "Özel Fm",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ozelfm.80.yayin.com.tr/;stream/1"
+  },
+  {
+    "id": "paldoga",
+    "name": "Pal Doğa",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.rcast.net/200259?/;stream.mp3"
+  },
+  {
+    "id": "palfm",
+    "name": "Pal FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palfm/playlist.m3u8"
+  },
+  {
+    "id": "palorient",
+    "name": "Pal Orient",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palorient/playlist.m3u8"
+  },
+  {
+    "id": "palslow",
+    "name": "Pal Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssldyg.radyotvonline.com/live/pallegend.stream/playlist.m3u8"
+  },
+  {
+    "id": "palstation",
+    "name": "Pal Station",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8"
+  },
+  {
+    "id": "parkfm",
+    "name": "Park FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.netradyom.com/listen/parkfm/radio.mp3/;stream.mp3"
+  },
+  {
+    "id": "polisradyosu",
+    "name": "Polis Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://m.egm.gov.tr:8093/stream?/;stream.mp3"
+  },
+  {
+    "id": "polisradyosutsm",
+    "name": "Polis Radyosu TSM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://m.egm.gov.tr:8093/;"
+  },
+  {
+    "id": "popbesk",
+    "name": "Popbesk",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/POPBESK128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "pophits",
+    "name": "Pop Hits",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC002_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "pophome",
+    "name": "Pop Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/pophome/playlist.m3u8"
+  },
+  {
+    "id": "powerturkeniyiler",
+    "name": "PowerTürk En İyiler",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerpop/mpeg/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "powerturkrap",
+    "name": "PowerTürk Rap",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerturkrap/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerdance",
+    "name": "Power Dance",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerdeep",
+    "name": "Power Deep",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerdeep/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerearth",
+    "name": "Power Earth",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8"
+  },
+  {
+    "id": "powergold",
+    "name": "Power Gold",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.powerapp.com.tr/powergold/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerhiphoprb",
+    "name": "Power HipHop R&B",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerjazz",
+    "name": "Power Jazz",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powersmoothjazz/abr/playlist.m3u8"
+  },
+  {
+    "id": "powersmooth",
+    "name": "Power Smooth",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powersmooth/abr/playlist.m3u8"
+  },
+  {
+    "id": "powerxlfm",
+    "name": "Power XL Fm",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerextralounge/abr/playlist.m3u8"
+  },
+  {
+    "id": "radiolight",
+    "name": "Radıo Lıght",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radiolight.net:8005/live"
+  },
+  {
+    "id": "radiolife",
+    "name": "Radio Life",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin2.canliyayin.org:8698/stream?/;stream.mp3"
+  },
+  {
+    "id": "radiomix",
+    "name": "Radio Mix",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:8002/stream"
+  },
+  {
+    "id": "radiomydonose",
+    "name": "Radio Mydonose",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "radioveronika",
+    "name": "Radio Veronika",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_L.aac?dist=DESKTOP"
+  },
+  {
+    "id": "radyobir",
+    "name": "RadyoBir",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://canli.radyobir.com.tr:7002/;"
+  },
+  {
+    "id": "radyovizyon",
+    "name": "Radyovizyon",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.netradyom.com/radio/9300/radio.mp3"
+  },
+  {
+    "id": "radyoaltinbas",
+    "name": "Radyo Altınbaş",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8"
+  },
+  {
+    "id": "radyoarnavutkoy",
+    "name": "Radyo Arnavutköy",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:4206/;"
+  },
+  {
+    "id": "radyoassos",
+    "name": "Radyo Assos",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.radio.co/sb2e24edf5/low?/;stream.mp3"
+  },
+  {
+    "id": "radyob",
+    "name": "Radyo B",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://abamedya.80.yayin.com.tr/stream"
+  },
+  {
+    "id": "radyobade",
+    "name": "Radyo Bade",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream-159.zeno.fm/3xufd3htcejuv?zs=-oDE4wZxTY2cMc7fqD6TZA"
+  },
+  {
+    "id": "radyobasaksehir",
+    "name": "Radyo Başakşehir",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://icecast.netmedya.net/rbasaksehir?/;stream.mp3"
+  },
+  {
+    "id": "radyobilim",
+    "name": "Radyo Bilim",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:8750/stream?"
+  },
+  {
+    "id": "radyobilkent",
+    "name": "Radyo Bilkent",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.netradyom.com/listen/radyobilkent/radio.mp3"
+  },
+  {
+    "id": "radyoboombox",
+    "name": "Radyo BoomBox",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyoboombox.com.tr/boombox/playlist.m3u8"
+  },
+  {
+    "id": "radyocamlicafm",
+    "name": "Radyo Çamlıca FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://camlicafm.ozelip.com:9314/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyocinar",
+    "name": "Radyo Çınar",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net:10992/;/;stream.mp3"
+  },
+  {
+    "id": "radyod",
+    "name": "Radyo D",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8"
+  },
+  {
+    "id": "radyodesibel",
+    "name": "Radyo Desibel",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://www.radyodesibel.com/stream.php/;stream.mp3"
+  },
+  {
+    "id": "radyodogubayazit",
+    "name": "Radyo Doğubayazıt",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8156/stream"
+  },
+  {
+    "id": "radyodurak",
+    "name": "Radyo Durak",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:8018/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoduet",
+    "name": "Radyo Düet",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyoduet.80.yayin.com.tr/stream?"
+  },
+  {
+    "id": "radyoefsane4lu",
+    "name": "Radyo Efsane 4 lu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/efsane4lu/playlist.m3u8"
+  },
+  {
+    "id": "radyoegehavalari",
+    "name": "Radyo Ege Havaları",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8"
+  },
+  {
+    "id": "radyoeksen",
+    "name": "Radyo Eksen",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssldyg.radyotvonline.com/pozitif/smil:eksen.smil/playlist.m3u8"
+  },
+  {
+    "id": "radyofeza",
+    "name": "Radyo Feza",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyofeza.com/8002/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyofg",
+    "name": "Radyo FG",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/fg"
+  },
+  {
+    "id": "radyofitrat",
+    "name": "Radyo Fıtrat",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyofitrat.radyotvonline.net/radyofitrat?/;stream.mp3"
+  },
+  {
+    "id": "radyogimsa",
+    "name": "Radyo Gimsa",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin2.canliyayin.org:9482/stream/;stream.mp3"
+  },
+  {
+    "id": "radyogol",
+    "name": "Radyo Gol",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/radyogol?/;stream.mp3"
+  },
+  {
+    "id": "radyogonulfm",
+    "name": "Radyo Gönül FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/GONUL_TURKULERI128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "radyohaber61",
+    "name": "Radyo Haber 61",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.netradyom.com/listen/radyohaber/radio.mp3"
+  },
+  {
+    "id": "radyoklasik",
+    "name": "Radyo Klasik",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BORUSAN_KLASIK128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "radyomars",
+    "name": "Radyo Mars",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:9400/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyomega",
+    "name": "Radyo Mega",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:4052/;"
+  },
+  {
+    "id": "radyomer",
+    "name": "Radyo Mer",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://tr2.socialsmart.tv/tepemedya/radyomer/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "radyomoda",
+    "name": "Radyo Moda",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://m.radyomoda.com.tr/stream"
+  },
+  {
+    "id": "radyomoni",
+    "name": "Radyo Moni",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:4262/;"
+  },
+  {
+    "id": "radyomunzur",
+    "name": "Radyo Munzur",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:3002/;"
+  },
+  {
+    "id": "radyoogut",
+    "name": "Radyo Öğüt",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:6004/;"
+  },
+  {
+    "id": "radyoozu",
+    "name": "Radyo Özü",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://s5.radio.co/s3ab6bdcb9/listen?"
+  },
+  {
+    "id": "radyopiramitfm",
+    "name": "Radyo Piramit FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net/2637/stream/;stream.mp3"
+  },
+  {
+    "id": "radyopop90",
+    "name": "Radyo Pop 90",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/POP90128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "radyopoturgeli",
+    "name": "Radyo Pötürgeli",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyopoturgeli.com/4444/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoremix",
+    "name": "Radyo Remix",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayin.com.tr:5250/;"
+  },
+  {
+    "id": "radyorota",
+    "name": "Radyo Rota",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7082/;/;stream.mp3"
+  },
+  {
+    "id": "radyosevtekfm",
+    "name": "Radyo Sevtek FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sevtekfm.ozelip.com/8020/stream?"
+  },
+  {
+    "id": "radyosole",
+    "name": "Radyo Sole",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SOLE128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "radyosupernet",
+    "name": "Radyo Süper Net",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://anadolu.liderhost.com.tr:10861/stream?"
+  },
+  {
+    "id": "radyotalya",
+    "name": "Radyo Talya",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://tr29.com/live?url=http://yayin.radyotalya.com:9424/;&tkn=92FwgrsnjUOTZihZFQ-nag&expires=1782601608&radyo-talya"
+  },
+  {
+    "id": "radyotezene",
+    "name": "Radyo Tezene",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/tezene/playlist.m3u8"
+  },
+  {
+    "id": "radyoton",
+    "name": "Radyo Ton",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8198/;"
+  },
+  {
+    "id": "radyotrafikistanbul",
+    "name": "Radyo Trafik İstanbul",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyotrafik/playlist.m3u8"
+  },
+  {
+    "id": "radyotrend",
+    "name": "Radyo Trend",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7032/stream?type=http&nocache=1/;stream.mp3"
+  },
+  {
+    "id": "radyotrio",
+    "name": "Radyo Trio",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyotrio.radyotvonline.net/radyotrio?/;stream.mp3"
+  },
+  {
+    "id": "radyoturan",
+    "name": "Radyo Turan",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net:10897/stream"
+  },
+  {
+    "id": "radyoturkiyem",
+    "name": "Radyo Türkiyem",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com/5254/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoturku",
+    "name": "Radyo Türkü",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin.radyomadyo.com:8008/stream"
+  },
+  {
+    "id": "radyoturkulerleturkiye",
+    "name": "Radyo Türkülerle Türkiye",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8"
+  },
+  {
+    "id": "radyoumut",
+    "name": "Radyo Umut",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyoserver1.okeylisans.com:8966/;"
+  },
+  {
+    "id": "radyovatan",
+    "name": "Radyo Vatan",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7026/stream"
+  },
+  {
+    "id": "radyovatanazerbaycan",
+    "name": "Radyo Vatan – Azerbaycan",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://node-16.zeno.fm/0kgkkzanmueuv?"
+  },
+  {
+    "id": "radyovenusgonen",
+    "name": "Radyo Venüs Gönen",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.turkiyeradyolari.com/gonenradyovenus/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyovivaclub",
+    "name": "Radyo Viva Club",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_club.m3u8"
+  },
+  {
+    "id": "radyovivaefkar",
+    "name": "Radyo Viva Efkar",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_efkar.m3u8"
+  },
+  {
+    "id": "radyovivatrendpop",
+    "name": "Radyo Viva Trend Pop",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_pop.m3u8"
+  },
+  {
+    "id": "radyovivaturka",
+    "name": "Radyo Viva Turka",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_turca.m3u8"
+  },
+  {
+    "id": "radyovoyage",
+    "name": "Radyo Voyage",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://voyagewmp.radyotvonline.com:80/stream"
+  },
+  {
+    "id": "radyoyuksel",
+    "name": "Radyo Yüksel",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://yayin2.canliyayin.org:8232/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyo10",
+    "name": "Radyo 10",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyoon/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyo2000fm",
+    "name": "Radyo 2000 Fm",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://edge1.socialsmart.tv/radyo2000/bant1/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "radyo7",
+    "name": "Radyo 7",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "http://46.20.3.250/;?type=mp3"
+  },
+  {
+    "id": "radyo7kuranmeali",
+    "name": "Radyo 7 Kuran Meali",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8"
+  },
+  {
+    "id": "radyo7nostalji",
+    "name": "Radyo 7 Nostalji",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8"
+  },
+  {
+    "id": "radyo7pophit",
+    "name": "Radyo 7 Pop Hit",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8"
+  },
+  {
+    "id": "radyo7tasavvuf",
+    "name": "Radyo 7 Tasavvuf",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8"
+  },
+  {
+    "id": "radyo7tsm",
+    "name": "Radyo 7 Tsm",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8"
+  },
+  {
+    "id": "radyo7home",
+    "name": "Radyo 7 | Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "http://37.247.98.8/stream/20/"
+  },
+  {
+    "id": "radyo7kuranarapcameal",
+    "name": "Radyo 7 – Kur’an Arapça & Meal",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8"
+  },
+  {
+    "id": "radyo7muslumferdiorhan",
+    "name": "Radyo 7 – Müslüm, Ferdi, Orhan",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8"
+  },
+  {
+    "id": "radyo72",
+    "name": "Radyo 72",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7052/stream?"
+  },
+  {
+    "id": "raphome",
+    "name": "Rap Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/raphome/playlist.m3u8"
+  },
+  {
+    "id": "relaxhome",
+    "name": "Relax Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/relaxhome/playlist.m3u8"
+  },
+  {
+    "id": "retroturk",
+    "name": "Retro Türk",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "risaletradyo",
+    "name": "Risalet Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8"
+  },
+  {
+    "id": "rockfm",
+    "name": "Rock FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://rockfm.rockfm.com.tr:9450/stream"
+  },
+  {
+    "id": "rockhits",
+    "name": "Rock Hits",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC017_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "rockstation",
+    "name": "Rock Station",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "rsfmradiosputnik",
+    "name": "RS FM – Radio Sputnik",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://nfw.ria.ru/flv/audio.aspx?ID=98318704&type=mp3"
+  },
+  {
+    "id": "saritramvay",
+    "name": "Sarı Tramvay",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/saritramvay/playlist.m3u8"
+  },
+  {
+    "id": "seyrfm",
+    "name": "Seyr FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net/8024/stream"
+  },
+  {
+    "id": "showellerhavaya",
+    "name": "Show Eller Havaya",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_ellerhavaya.m3u8"
+  },
+  {
+    "id": "showslow",
+    "name": "Show Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_slow.m3u8"
+  },
+  {
+    "id": "showtrend",
+    "name": "Show Trend",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_trend.m3u8"
+  },
+  {
+    "id": "show90lar",
+    "name": "Show 90’lar",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_90lar.m3u8"
+  },
+  {
+    "id": "silivrimetropolfm",
+    "name": "Silivri Metropol FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream2.rtvtakip.com:7034/stream/;stream.mp3"
+  },
+  {
+    "id": "slowhits",
+    "name": "Slow Hits",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC030_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "slowhome",
+    "name": "Slow Home",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/slowhome/playlist.m3u8"
+  },
+  {
+    "id": "slow7",
+    "name": "Slow 7",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8"
+  },
+  {
+    "id": "somafm",
+    "name": "Soma FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8010/stream?/;stream.mp3"
+  },
+  {
+    "id": "soutalkhaleej",
+    "name": "Sout Al Khaleej",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://live.kwikmotion.com/qmcslkrradiolive/slkrradio/playlist.m3u8"
+  },
+  {
+    "id": "srtfm",
+    "name": "Srt FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://srtfm.ozelip.com/9902/stream"
+  },
+  {
+    "id": "starartifm",
+    "name": "Star Artı FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ritim.80.yayin.com.tr/stream?/;stream.mp3"
+  },
+  {
+    "id": "sunradyo",
+    "name": "Sun Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://tr2.socialsmart.tv/tepemedya/sunradyo/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "supersovradyo",
+    "name": "Süpersov Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net:6065/;"
+  },
+  {
+    "id": "super2fm",
+    "name": "Süper2 FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "tgrtfm",
+    "name": "Tgrt FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm?/;stream.mp3"
+  },
+  {
+    "id": "therockradio",
+    "name": "The Rock Radio",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/rockland/playlist.m3u8"
+  },
+  {
+    "id": "tumzamanlarineniyileri",
+    "name": "Tüm Zamanların En İyileri",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "tv100haber",
+    "name": "TV100 Haber",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssldyg2.radyotvonline.com/live/tv100radyo.stream/playlist.m3u8"
+  },
+  {
+    "id": "ulusalradyo",
+    "name": "Ulusal Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radio.guventechnology.com/9302/stream?/;stream.mp3"
+  },
+  {
+    "id": "ulusalradyosanat",
+    "name": "Ulusal Radyo – Sanat",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radio.guventechnology.com/9312/stream?/;stream.mp3"
+  },
+  {
+    "id": "ulusalradyoturku",
+    "name": "Ulusal Radyo – Türkü",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radio.guventechnology.com/9308/stream?/;stream.mp3"
+  },
+  {
+    "id": "ulkeradyo",
+    "name": "Ülke Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/ulkeradyo.stream_aac/playlist.m3u8"
+  },
+  {
+    "id": "ulkufm",
+    "name": "Ülkü FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:4112/;"
+  },
+  {
+    "id": "uskudarmusikicemiyetiradyosu",
+    "name": "Üsküdar Musiki Cemiyeti Radyosu",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/14_Uskudar_Musiki_Cemiyeti.stream/playlist.m3u8"
+  },
+  {
+    "id": "virginradioturkiye",
+    "name": "Virgin Radio Türkiye",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "viyanafm",
+    "name": "Viyana FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.viyanafm.at/viyanafm/stream?/;stream.mp3"
+  },
+  {
+    "id": "yenipop",
+    "name": "Yeni Pop",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC006_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "yenirap",
+    "name": "Yeni Rap",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC018_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "yenislow",
+    "name": "Yeni Slow",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC021_SO1AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "yildizfm",
+    "name": "Yıldız FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://wowza1.radyotvonline.com/shoutcast/yildizfm.stream/playlist.m3u8"
+  },
+  {
+    "id": "yolarkadasimradyo",
+    "name": "Yol Arkadaşım Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/YOL_ARKADASIM128AAC.aac?/;stream.mp3"
+  },
+  {
+    "id": "yonradyo",
+    "name": "Yön Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.radyolarburada.com:8020/;?type=http&nocache=107036"
+  },
+  {
+    "id": "yorefm",
+    "name": "Yöre FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo.yayindakiler.com:4082/;"
+  },
+  {
+    "id": "yorukfm",
+    "name": "Yörük FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "zarafm",
+    "name": "Zara FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net:8150/stream?/;stream.mp3"
+  },
+  {
+    "id": "01fm",
+    "name": "01 FM",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.turkiyeradyolari.com/01fm/stream?/;stream.mp3"
+  },
+  {
+    "id": "24radyo",
+    "name": "24 Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://radyo24.radyotvonline.net/radyo24?/;stream.mp3"
+  },
+  {
+    "id": "894bizimradyo",
+    "name": "89.4 Bizim Radyo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://sslyayin.netyayin.net/8162/stream/;stream.mp3"
+  },
+  {
+    "id": "worldhits",
+    "name": "World Hits",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8"
+  },
+  {
+    "id": "xradio",
+    "name": "X Radıo",
+    "category": "Yerel",
+    "city": "İstanbul",
+    "streamUrl": "https://stream.xradio.com.tr:8770"
+  },
+  {
+    "id": "aktiffm",
+    "name": "Aktif FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://herkesmobil.com:8443/stream"
+  },
+  {
+    "id": "batiradyo",
+    "name": "Batı Radyo",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://sslyayin.netyayin.net:10902/;"
+  },
+  {
+    "id": "bergamabestfm",
+    "name": "Bergama Best FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://bergamab.80.yayin.com.tr/stream"
+  },
+  {
+    "id": "bucafm",
+    "name": "Buca FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.yayin.com.tr:4444/;"
+  },
+  {
+    "id": "canradyo",
+    "name": "Can Radyo",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.yayindakiler.com:3124/;"
+  },
+  {
+    "id": "dadaradyo",
+    "name": "Dada Radyo",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.yayin.com.tr:5088/;"
+  },
+  {
+    "id": "doksanlarfm",
+    "name": "Doksanlar FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8"
+  },
+  {
+    "id": "imbatfm",
+    "name": "İmbat FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.medyahost.com.tr/8034/stream"
+  },
+  {
+    "id": "izmirkordonfm",
+    "name": "İzmir Kordon FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.medyahost.com.tr/8050/stream?/;stream.mp3"
+  },
+  {
+    "id": "izmirradyocagri",
+    "name": "İzmir Radyo Çağrı",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.wlsrv.com:8604/stream?/;stream.mp3"
+  },
+  {
+    "id": "liderfm",
+    "name": "Lider FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8108/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoege",
+    "name": "Radyo Ege",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://istek.ozelip.com/radyoege"
+  },
+  {
+    "id": "radyokordelya",
+    "name": "Radyo Kordelya",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.medyahost.com.tr/8048/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoliderfm",
+    "name": "Radyo Lider FM",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/playlist.m3u8"
+  },
+  {
+    "id": "radyopause",
+    "name": "Radyo Pause",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyopause.ozelip.com.tr:8040/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoromantikturk",
+    "name": "Radyo Romantik Türk",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo.yayin.com.tr:6042/;"
+  },
+  {
+    "id": "radyosahil",
+    "name": "Radyo Sahil",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8056/stream"
+  },
+  {
+    "id": "radyotrafikizmir",
+    "name": "Radyo Trafik İzmir",
+    "category": "Yerel",
+    "city": "İzmir",
+    "streamUrl": "https://wowza1.radyotvonline.com/saran/radyotrafikizmir.stream/playlist.m3u8"
+  },
+  {
+    "id": "afsinfm",
+    "name": "Afşin Fm",
+    "category": "Yerel",
+    "city": "Kahramanmaraş",
+    "streamUrl": "https://radyo.arkacadde.org/4646/afsinradyo.mp3?/;stream.mp3"
+  },
+  {
+    "id": "elbistankentfm",
+    "name": "Elbistan Kent FM",
+    "category": "Yerel",
+    "city": "Kahramanmaraş",
+    "streamUrl": "https://radyo.arkacadde.org/4648/elbistankentfm.mp3"
+  },
+  {
+    "id": "elbistanyorefm",
+    "name": "Elbistan Yöre FM",
+    "category": "Yerel",
+    "city": "Kahramanmaraş",
+    "streamUrl": "https://ip.elbistanyorefm.com.tr:8022/stream?/;stream.mp3"
+  },
+  {
+    "id": "goksunfm",
+    "name": "Göksun FM",
+    "category": "Yerel",
+    "city": "Kahramanmaraş",
+    "streamUrl": "https://sslyayin.netyayin.net:10970/stream?/;stream.mp3"
+  },
+  {
+    "id": "kahramanmarasfreshfm",
+    "name": "Kahramanmaraş Fresh FM",
+    "category": "Yerel",
+    "city": "Kahramanmaraş",
+    "streamUrl": "https://canli.radyofresh.com/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyofresh",
+    "name": "Radyo Fresh",
+    "category": "Yerel",
+    "city": "Kahramanmaraş",
+    "streamUrl": "http://canli.radyofresh.com:8000/stream"
+  },
+  {
+    "id": "cagdasradyokaraman",
+    "name": "Çağdaş Radyo Karaman",
+    "category": "Yerel",
+    "city": "Karaman",
+    "streamUrl": "https://radyo.yayin.com.tr:4366/;"
+  },
+  {
+    "id": "kralimfm",
+    "name": "Kralım FM",
+    "category": "Yerel",
+    "city": "Kars",
+    "streamUrl": "https://dinle.kralimfm.com/7890/stream"
+  },
+  {
+    "id": "kastamonufm",
+    "name": "Kastamonu FM",
+    "category": "Yerel",
+    "city": "Kastamonu",
+    "streamUrl": "https://radyo.yayin.com.tr:4264/;"
+  },
+  {
+    "id": "radyo37",
+    "name": "Radyo 37",
+    "category": "Yerel",
+    "city": "Kastamonu",
+    "streamUrl": "https://radyo.yayindakiler.com:3192/;"
+  },
+  {
+    "id": "enderunfm",
+    "name": "Enderun FM",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://yayin2.canliyayin.org:7052/stream"
+  },
+  {
+    "id": "erciyesfmkayseri",
+    "name": "Erciyes Fm Kayseri",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://streamtr.turkiyeradyolari.com/15238/stream?/;stream.mp3"
+  },
+  {
+    "id": "furkanradyokayseri",
+    "name": "Furkan Radyo Kayseri",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://radyo.yayindakiler.com:6191/;"
+  },
+  {
+    "id": "kayseribirlikfm",
+    "name": "Kayseri Birlik FM",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://yayin2.canliyayin.org:7082/stream"
+  },
+  {
+    "id": "kayserigozdefm",
+    "name": "Kayseri Gözde Fm",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7067/stream?/;stream.mp3"
+  },
+  {
+    "id": "kayserikayradyo",
+    "name": "Kayseri Kay Radyo",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://radyo.yayindakiler.com:3054/;"
+  },
+  {
+    "id": "kayserikentfm",
+    "name": "Kayseri Kent FM",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://radyo.yayindakiler.com:4056/;"
+  },
+  {
+    "id": "kayserikolejfm",
+    "name": "Kayseri Kolej FM",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://sslyayin.netyayin.net/8096/stream/;stream.mp3"
+  },
+  {
+    "id": "kolejfm",
+    "name": "Kolej FM",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://sslyayin.netyayin.net:8096/;"
+  },
+  {
+    "id": "radyohankayseri",
+    "name": "Radyo Han Kayseri",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "http://sslyayin.netyayin.net/8094/stream"
+  },
+  {
+    "id": "radyoradar",
+    "name": "Radyo Radar",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://live.radyoradar.com/default"
+  },
+  {
+    "id": "radyoturk",
+    "name": "Radyo Türk",
+    "category": "Yerel",
+    "city": "Kayseri",
+    "streamUrl": "https://radyo.yayindakiler.com:4028/;"
+  },
+  {
+    "id": "keskinfm",
+    "name": "Keskin FM",
+    "category": "Yerel",
+    "city": "Kırıkkale",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8142/stream"
+  },
+  {
+    "id": "ozfm",
+    "name": "Öz Fm",
+    "category": "Yerel",
+    "city": "Kırıkkale",
+    "streamUrl": "https://ip231.ozelip.com/9914/stream/;stream.mp3"
+  },
+  {
+    "id": "radyo71",
+    "name": "Radyo 71",
+    "category": "Yerel",
+    "city": "Kırıkkale",
+    "streamUrl": "https://radyo.yayin.com.tr:5924/;"
+  },
+  {
+    "id": "serhatfm",
+    "name": "Serhat FM",
+    "category": "Yerel",
+    "city": "Kırklareli",
+    "streamUrl": "https://yayin.serhatfm.com:9150"
+  },
+  {
+    "id": "kirsehirradyokent",
+    "name": "Kırşehir Radyo Kent",
+    "category": "Yerel",
+    "city": "Kırşehir",
+    "streamUrl": "https://radyo1.radyo-dinle.tc/8122/stream?"
+  },
+  {
+    "id": "kilisfm",
+    "name": "Kilis FM",
+    "category": "Yerel",
+    "city": "Kilis",
+    "streamUrl": "https://radyo.yayin.com.tr:7979/;"
+  },
+  {
+    "id": "kilissultanradyo",
+    "name": "Kilis Sultan Radyo",
+    "category": "Yerel",
+    "city": "Kilis",
+    "streamUrl": "https://radyo.yayin.com.tr:1060/;"
+  },
+  {
+    "id": "enerjislow1062kktc",
+    "name": "Enerji Slow 106.2 – KKTC",
+    "category": "Yerel",
+    "city": "KKTC",
+    "streamUrl": "https://live.enerjiplay.com/stream/enerjislow?/;stream.mp3"
+  },
+  {
+    "id": "enerji931kktc",
+    "name": "Enerji 93.1 – KKTC",
+    "category": "Yerel",
+    "city": "KKTC",
+    "streamUrl": "https://live.enerjiplay.com/stream/enerji?/;stream.mp3"
+  },
+  {
+    "id": "goncafm",
+    "name": "Gonca FM",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://sslyayin.netyayin.net/8912/stream/;stream.mp3"
+  },
+  {
+    "id": "kocaelimegafm",
+    "name": "Kocaeli Mega FM",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://stream.turkiyeradyolari.com/megafm/stream?/;stream.mp3"
+  },
+  {
+    "id": "kocaeliradyogul",
+    "name": "Kocaeli Radyo Gül",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://yayin2.canliyayin.org:10989/;stream.mp3"
+  },
+  {
+    "id": "radyokaramursel",
+    "name": "Radyo Karamürsel",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://yayin1.yayindakiler.com:3052"
+  },
+  {
+    "id": "radyoki",
+    "name": "Radyo Ki",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://listen.powerapp.com.tr/radyoki/mpeg/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "radyomavi",
+    "name": "Radyo Mavi",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://sslyayin.netyayin.net:10974/stream"
+  },
+  {
+    "id": "radyomavikocaeli",
+    "name": "Radyo Mavi Kocaeli",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://sslyayin.netyayin.net/8070/stream/;stream.mp3"
+  },
+  {
+    "id": "radyonikomedya",
+    "name": "Radyo Nikomedya",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7091/stream"
+  },
+  {
+    "id": "raksfm",
+    "name": "Raks FM",
+    "category": "Yerel",
+    "city": "Kocaeli",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7092/stream"
+  },
+  {
+    "id": "gozyasifm",
+    "name": "Gözyaşı FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://yayin2.canliyayin.org:8700/stream"
+  },
+  {
+    "id": "ilginfm",
+    "name": "Ilgın FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://ilginfm.ozelip.com:9942/;"
+  },
+  {
+    "id": "kentfmeregli",
+    "name": "Kent FM Ereğli",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://kentfm955.ozelip.com/9306/stream?/;stream.mp3"
+  },
+  {
+    "id": "konyafm",
+    "name": "Konya FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8022/stream"
+  },
+  {
+    "id": "konyaisrafm",
+    "name": "Konya İsra FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://yayin2.canliyayin.org:8210/stream?/;stream.mp3"
+  },
+  {
+    "id": "konyaseydisehirfm",
+    "name": "Konya Seydişehir Fm",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/seydisehirfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoen",
+    "name": "Radyo En",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://yayin2.canliyayin.org:7222/stream"
+  },
+  {
+    "id": "radyogenclik",
+    "name": "Radyo Gençlik",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://canli.radyogenclik.com:9000/stream"
+  },
+  {
+    "id": "radyonetfm",
+    "name": "Radyo Net FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://sslyayin.netyayin.net/8068/stream"
+  },
+  {
+    "id": "radyonetkonya",
+    "name": "Radyo Net Konya",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://sslyayin.netyayin.net:8068/stream?/;stream.mp3"
+  },
+  {
+    "id": "ribatfm",
+    "name": "Ribat FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://yayin2.canliyayin.org:7010/stream"
+  },
+  {
+    "id": "selamradyo",
+    "name": "Selam Radyo",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "http://yayin1.canliyayin.org:7066/stream/;stream.mp3"
+  },
+  {
+    "id": "seydisehirfm",
+    "name": "Seydişehir FM",
+    "category": "Yerel",
+    "city": "Konya",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8070/stream"
+  },
+  {
+    "id": "kutahyaaktiffm",
+    "name": "Kütahya Aktif FM",
+    "category": "Yerel",
+    "city": "Kütahya",
+    "streamUrl": "https://radyo.yayindakiler.com:3164/;"
+  },
+  {
+    "id": "radioactive",
+    "name": "Radıo Actıve",
+    "category": "Yerel",
+    "city": "Kütahya",
+    "streamUrl": "https://yayin1.yayindakiler.com:3164/stream"
+  },
+  {
+    "id": "radyodumlupinar",
+    "name": "Radyo Dumlupınar",
+    "category": "Yerel",
+    "city": "Kütahya",
+    "streamUrl": "http://radyo.yayin.com.tr:6090/stream?type=http&nocache=20"
+  },
+  {
+    "id": "dostfmmalatya",
+    "name": "Dost FM Malatya",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/dostfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "erfmmalatya",
+    "name": "Er FM Malatya",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://edge1.socialsmart.tv/erfm/bant1/icecast.audio"
+  },
+  {
+    "id": "fonradyo",
+    "name": "Fon Radyo",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyofon/stream?/;stream.mp3"
+  },
+  {
+    "id": "malatyacaglarfm",
+    "name": "Malatya Çağlar Fm",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyocaglar/stream?/;stream.mp3"
+  },
+  {
+    "id": "malatyaradyoimparator",
+    "name": "Malatya Radyo İmparator",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://radyo.yayindakiler.com:4042/;"
+  },
+  {
+    "id": "nurfm",
+    "name": "Nur FM",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8136/;"
+  },
+  {
+    "id": "radyoahenk",
+    "name": "Radyo Ahenk",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://yayin.radyomadyo.com:8014/stream"
+  },
+  {
+    "id": "radyocaglar",
+    "name": "Radyo Çağlar",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8128/stream"
+  },
+  {
+    "id": "radyofon",
+    "name": "Radyo Fon",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9416/stream"
+  },
+  {
+    "id": "radyohuzurmalatya",
+    "name": "Radyo Huzur Malatya",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/malatyaradyohuzur/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyokampus",
+    "name": "Radyo Kampüs",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://sslyayin.netyayin.net:8048/stream/;stream.mp3"
+  },
+  {
+    "id": "radyozafer",
+    "name": "Radyo Zafer",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://radyozafer.ozelip.com:8034/stream"
+  },
+  {
+    "id": "radyo44",
+    "name": "Radyo 44",
+    "category": "Yerel",
+    "city": "Malatya",
+    "streamUrl": "https://radyo44.80.yayin.com.tr/stream?"
+  },
+  {
+    "id": "manisaradyohiras",
+    "name": "Manisa Radyo Hiraş",
+    "category": "Yerel",
+    "city": "Manisa",
+    "streamUrl": "https://radyo.wlsrv.com:9082/;/;stream.mp3"
+  },
+  {
+    "id": "radyogokkusagi",
+    "name": "Radyo Gökkuşağı",
+    "category": "Yerel",
+    "city": "Manisa",
+    "streamUrl": "https://live.radyo.in/9700/stream/;stream.mp3"
+  },
+  {
+    "id": "radyosecilfm",
+    "name": "Radyo Seçil FM",
+    "category": "Yerel",
+    "city": "Manisa",
+    "streamUrl": "https://canli.radyosecil.com.tr/live"
+  },
+  {
+    "id": "tempofm",
+    "name": "Tempo FM",
+    "category": "Yerel",
+    "city": "Manisa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8170/stream"
+  },
+  {
+    "id": "aleffm",
+    "name": "Alef FM",
+    "category": "Yerel",
+    "city": "Mardin",
+    "streamUrl": "https://netyayin.jsproduksiyon.com:9010/alef"
+  },
+  {
+    "id": "emekradyo",
+    "name": "Emek Radyo",
+    "category": "Yerel",
+    "city": "Mardin",
+    "streamUrl": "https://yayin5.radyohizmeti.com:10992/stream/;stream.mp3"
+  },
+  {
+    "id": "radyozergan",
+    "name": "Radyo Zergan",
+    "category": "Yerel",
+    "city": "Mardin",
+    "streamUrl": "https://sslyayin.netyayin.net/radyozergan/stream"
+  },
+  {
+    "id": "gozdefm",
+    "name": "Gözde FM",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8190/stream"
+  },
+  {
+    "id": "hilalfmmut",
+    "name": "Hilal FM Mut",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9314/stream?/;stream.mp3"
+  },
+  {
+    "id": "icelfm",
+    "name": "İçel FM",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://tr2.socialsmart.tv/tepemedya/icelfm/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "mersinfm",
+    "name": "Mersin Fm",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://tr2.socialsmart.tv/tepemedya/mersinfm/icecast.audio?/;stream.mp3"
+  },
+  {
+    "id": "mersinradyometropol",
+    "name": "Mersin Radyo Metropol",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyometropol/stream?/;stream.mp3"
+  },
+  {
+    "id": "mersintarsusfm",
+    "name": "Mersin Tarsus FM",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://tarsusfm.80.yayin.com.tr/stream/;stream.mp3"
+  },
+  {
+    "id": "mixfm",
+    "name": "Mix FM",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://mixfm.ozelip.com:9598/stream"
+  },
+  {
+    "id": "mixfmmersin",
+    "name": "Mix Fm Mersin",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://ssl16.ozelip.com/asistan/stream/8aa9fd0f13881c98afb2ca549c9037f6?/;stream.mp3"
+  },
+  {
+    "id": "radyoakdenizmersin",
+    "name": "Radyo Akdeniz Mersin",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://radyoplayer.net/listen/f3e1546c9cb98c512a5349db38707db1?"
+  },
+  {
+    "id": "radyokent985",
+    "name": "Radyo Kent 98.5",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://anadolu.liderhost.com.tr:10906/stream"
+  },
+  {
+    "id": "radyomerkoc",
+    "name": "Radyo Merkoç",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://host10.onlineradyotv.net/1"
+  },
+  {
+    "id": "radyometropol",
+    "name": "Radyo Metropol",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9312/stream"
+  },
+  {
+    "id": "radyoulku",
+    "name": "Radyo Ülkü",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://radyo.yayin.com.tr:4006/;"
+  },
+  {
+    "id": "tarsusyarenfm",
+    "name": "Tarsus Yaren FM",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://yarenfmn.80.yayin.com.tr/stream"
+  },
+  {
+    "id": "yarenfm",
+    "name": "Yaren FM",
+    "category": "Yerel",
+    "city": "Mersin",
+    "streamUrl": "https://radyo.yayin.com.tr:9830/;"
+  },
+  {
+    "id": "bodrumfm",
+    "name": "Bodrum FM",
+    "category": "Yerel",
+    "city": "Muğla",
+    "streamUrl": "https://live.bodrumfm.org/stream/;stream.mp3"
+  },
+  {
+    "id": "likyaclassfm",
+    "name": "Likya Class FM",
+    "category": "Yerel",
+    "city": "Muğla",
+    "streamUrl": "https://yayin1.canlitv.fun:8026/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyolikya",
+    "name": "Radyo Likya",
+    "category": "Yerel",
+    "city": "Muğla",
+    "streamUrl": "https://radyo.yayin.com.tr:4260/;"
+  },
+  {
+    "id": "radyomugla",
+    "name": "Radyo Muğla",
+    "category": "Yerel",
+    "city": "Muğla",
+    "streamUrl": "https://radyo.yayindakiler.com:3006/;"
+  },
+  {
+    "id": "turfm",
+    "name": "Tur FM",
+    "category": "Yerel",
+    "city": "Muğla",
+    "streamUrl": "https://sslyayin.netyayin.net/4848/stream/;stream.mp3"
+  },
+  {
+    "id": "radyo49",
+    "name": "Radyo 49",
+    "category": "Yerel",
+    "city": "Muş",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyo49/stream?/;stream.mp3"
+  },
+  {
+    "id": "kapadokyafm",
+    "name": "Kapadokya FM",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "https://stream.turkiyeradyolari.com/9348/stream"
+  },
+  {
+    "id": "kapadokyafm945",
+    "name": "Kapadokya FM 94.5",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "https://stream.turkiyeradyolari.com/kapadokyafm/stream?/;stream.mp3"
+  },
+  {
+    "id": "keyffmnevsehir",
+    "name": "Keyf Fm Nevşehir",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "https://streamtr.turkiyeradyolari.com/15188/stream?/;stream.mp3"
+  },
+  {
+    "id": "nevsehirradyomega",
+    "name": "Nevşehir Radyo Mega",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "https://yayin.nevsehirmegaradyo.com/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyokeyf",
+    "name": "Radyo Keyf",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "https://streamtr.turkiyeradyolari.com/15188/;"
+  },
+  {
+    "id": "radyonevsehir",
+    "name": "Radyo Nevşehir",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "https://stream2.rtvtakip.com:7025/;"
+  },
+  {
+    "id": "radyo50",
+    "name": "Radyo 50",
+    "category": "Yerel",
+    "city": "Nevşehir",
+    "streamUrl": "http://streamtr.turkiyeradyolari.com:15098/;stream"
+  },
+  {
+    "id": "borfm",
+    "name": "Bor FM",
+    "category": "Yerel",
+    "city": "Niğde",
+    "streamUrl": "https://a7.asurahosting.com:8350/radio.mp3"
+  },
+  {
+    "id": "nigdecanradyo",
+    "name": "Niğde Can Radyo",
+    "category": "Yerel",
+    "city": "Niğde",
+    "streamUrl": "https://dinle.canradyonigde.com/8048/stream?/;stream.mp3"
+  },
+  {
+    "id": "nigdefm",
+    "name": "Niğde FM",
+    "category": "Yerel",
+    "city": "Niğde",
+    "streamUrl": "https://radyoserver3.okeylisans.com:8644/stream"
+  },
+  {
+    "id": "ordufm",
+    "name": "Ordu FM",
+    "category": "Yerel",
+    "city": "Ordu",
+    "streamUrl": "https://radyo.yayindakiler.com:8012/stream?/;stream.mp3"
+  },
+  {
+    "id": "ordumodafm",
+    "name": "Ordu Moda FM",
+    "category": "Yerel",
+    "city": "Ordu",
+    "streamUrl": "https://modafm.ozelip.com.tr:8016/stream?/;stream.mp3"
+  },
+  {
+    "id": "sahaneradyo",
+    "name": "Şahane Radyo",
+    "category": "Yerel",
+    "city": "Ordu",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8058/stream"
+  },
+  {
+    "id": "unyemelodifm",
+    "name": "Ünye Melodi FM",
+    "category": "Yerel",
+    "city": "Ordu",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9366/stream"
+  },
+  {
+    "id": "osmaniyeradyogonul",
+    "name": "Osmaniye Radyo Gönül",
+    "category": "Yerel",
+    "city": "Osmaniye",
+    "streamUrl": "https://sslyayin.netyayin.net/gonulfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyoyakamoz",
+    "name": "Radyo Yakamoz",
+    "category": "Yerel",
+    "city": "Osmaniye",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8152/stream"
+  },
+  {
+    "id": "radyo2000osmaniye",
+    "name": "Radyo 2000 Osmaniye",
+    "category": "Yerel",
+    "city": "Osmaniye",
+    "streamUrl": "https://sslyayin.netyayin.net:10915/;"
+  },
+  {
+    "id": "radyo80",
+    "name": "Radyo 80",
+    "category": "Yerel",
+    "city": "Osmaniye",
+    "streamUrl": "https://www.radyo80.com/stream.php/;stream.mp3"
+  },
+  {
+    "id": "2000fm",
+    "name": "2000 FM",
+    "category": "Yerel",
+    "city": "Osmaniye",
+    "streamUrl": "https://sslyayin.netyayin.net/8006/stream"
+  },
+  {
+    "id": "radyokaradeniz",
+    "name": "Radyo Karadeniz",
+    "category": "Yerel",
+    "city": "Rize",
+    "streamUrl": "https://radyomar.80.yayin.com.tr/stream"
+  },
+  {
+    "id": "rizegelisimradyo",
+    "name": "Rize Gelişim Radyo",
+    "category": "Yerel",
+    "city": "Rize",
+    "streamUrl": "https://radyo.yayindakiler.com:4008/;"
+  },
+  {
+    "id": "adafm",
+    "name": "Ada FM",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://yayin.webfirmam.com/adafm.mp3"
+  },
+  {
+    "id": "akyazifm",
+    "name": "Akyazı FM",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/8078/stream"
+  },
+  {
+    "id": "doluradyo",
+    "name": "Dolu Radyo",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7070/stream"
+  },
+  {
+    "id": "imparatorfm",
+    "name": "İmparator FM",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://still-haze-4e9d.ilk-er.workers.dev/"
+  },
+  {
+    "id": "imparatorfmsakarya",
+    "name": "İmparator FM Sakarya",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/imparatorfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "kadirgafm",
+    "name": "Kadırga FM",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://sslyayin.radyoyayini.com/8144/stream?/;stream.mp3"
+  },
+  {
+    "id": "kemencefm",
+    "name": "Kemençe FM",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://radyo.yayin.com.tr:4140/;"
+  },
+  {
+    "id": "radyonet893",
+    "name": "Radyo Net 89.3",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://streaming.radionomy.com/;"
+  },
+  {
+    "id": "romantiksessakarya",
+    "name": "Romantik Ses Sakarya",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://radyo.romantikses.com/romantiksessakary/stream"
+  },
+  {
+    "id": "sakaryaradyomega",
+    "name": "Sakarya Radyo Mega",
+    "category": "Yerel",
+    "city": "Sakarya",
+    "streamUrl": "https://stream.turkiyeradyolari.com/radyomega102/stream?/;stream.mp3"
+  },
+  {
+    "id": "merkezfm",
+    "name": "Merkez FM",
+    "category": "Yerel",
+    "city": "Samsun",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7007/stream?"
+  },
+  {
+    "id": "radyogercek",
+    "name": "Radyo Gerçek",
+    "category": "Yerel",
+    "city": "Samsun",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8198/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyokulup104",
+    "name": "Radyo Kulüp 104",
+    "category": "Yerel",
+    "city": "Samsun",
+    "streamUrl": "https://sslyayin.radyoyayini.com/8012/stream"
+  },
+  {
+    "id": "samsunfistikfm",
+    "name": "Samsun Fıstık Fm",
+    "category": "Yerel",
+    "city": "Samsun",
+    "streamUrl": "https://sslyayin.radyoyayini.com:7029/stream?/;stream.mp3"
+  },
+  {
+    "id": "samsunhaberradyo",
+    "name": "Samsun Haber Radyo",
+    "category": "Yerel",
+    "city": "Samsun",
+    "streamUrl": "https://sslyayin.radyoyayini.com/8014/stream"
+  },
+  {
+    "id": "termetempofm",
+    "name": "Terme Tempo FM",
+    "category": "Yerel",
+    "city": "Samsun",
+    "streamUrl": "https://live.radyo.in/8062/stream?"
+  },
+  {
+    "id": "boyabatezgifm",
+    "name": "Boyabat Ezgi FM",
+    "category": "Yerel",
+    "city": "Sinop",
+    "streamUrl": "https://radyo.yayindakiler.com:3044/;"
+  },
+  {
+    "id": "curadyocumhuriyetuniversitesi",
+    "name": "CU Radyo – Cumhuriyet Üniversitesi",
+    "category": "Yerel",
+    "city": "Sivas",
+    "streamUrl": "https://ip1.ozelip.com/8046/stream/;stream.mp3"
+  },
+  {
+    "id": "vitaminfm",
+    "name": "Vitamin FM",
+    "category": "Yerel",
+    "city": "Sivas",
+    "streamUrl": "https://ssl22.radyotelekom.com/8190/stream?"
+  },
+  {
+    "id": "edessafm",
+    "name": "Edessa FM",
+    "category": "Yerel",
+    "city": "Şanlıurfa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8162/stream"
+  },
+  {
+    "id": "harranfm",
+    "name": "Harran FM",
+    "category": "Yerel",
+    "city": "Şanlıurfa",
+    "streamUrl": "https://dinle.harranfm.com/8026/stream?"
+  },
+  {
+    "id": "radyoliva",
+    "name": "Radyo Liva",
+    "category": "Yerel",
+    "city": "Şanlıurfa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8166/stream"
+  },
+  {
+    "id": "radyourfa",
+    "name": "Radyo Urfa",
+    "category": "Yerel",
+    "city": "Şanlıurfa",
+    "streamUrl": "https://radyourfa.ozelip.com/8038/stream/;stream.mp3"
+  },
+  {
+    "id": "urfagapfm",
+    "name": "Urfa Gap FM",
+    "category": "Yerel",
+    "city": "Şanlıurfa",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8164/stream"
+  },
+  {
+    "id": "armonifm",
+    "name": "Armoni FM",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "http://armonifm.tr/proxy.php"
+  },
+  {
+    "id": "corlufm",
+    "name": "Çorlu FM",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8054/stream"
+  },
+  {
+    "id": "corlutempofm",
+    "name": "Çorlu Tempo FM",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://stream2.rtvtakip.com:7016/stream"
+  },
+  {
+    "id": "gencfmcerkezkoy",
+    "name": "Genç FM Çerkezköy",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://yayin.yayindakiler.com:4052/;"
+  },
+  {
+    "id": "radyocan",
+    "name": "Radyo Can",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://radyo.yayindakiler.com:4174/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyofree",
+    "name": "Radyo Free",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://icecast.netmedya.net/radyofree?"
+  },
+  {
+    "id": "radyoseker",
+    "name": "Radyo Şeker",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://radyo.yayin.com.tr:4046/steam?/;stream.mp3"
+  },
+  {
+    "id": "tekirdaggencfm",
+    "name": "Tekirdağ Genç Fm",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://radyo.yayindakiler.com:4052/;"
+  },
+  {
+    "id": "tekirdagradyocan",
+    "name": "Tekirdağ Radyo Can",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://radyo.yayindakiler.com:4174/;"
+  },
+  {
+    "id": "tekirdagradyoseker",
+    "name": "Tekirdağ Radyo Şeker",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://radyo.yayin.com.tr:4046/;"
+  },
+  {
+    "id": "tempofmcorlu",
+    "name": "Tempo FM Çorlu",
+    "category": "Yerel",
+    "city": "Tekirdağ",
+    "streamUrl": "https://stream2.rtvtakip.com:7016/;"
+  },
+  {
+    "id": "ozlemfmtokat",
+    "name": "Özlem FM Tokat",
+    "category": "Yerel",
+    "city": "Tokat",
+    "streamUrl": "https://radyo.yayin.com.tr:4100/;"
+  },
+  {
+    "id": "radyoextratokat",
+    "name": "Radyo Extra Tokat",
+    "category": "Yerel",
+    "city": "Tokat",
+    "streamUrl": "https://radyoext.80.yayin.com.tr/stream?"
+  },
+  {
+    "id": "radyosinerji",
+    "name": "Radyo Sinerji",
+    "category": "Yerel",
+    "city": "Tokat",
+    "streamUrl": "https://radio.guventechnology.com/9994/stream?"
+  },
+  {
+    "id": "radyotokat",
+    "name": "Radyo Tokat",
+    "category": "Yerel",
+    "city": "Tokat",
+    "streamUrl": "https://radyoto2.80.yayin.com.tr/stream?"
+  },
+  {
+    "id": "sinerjifm",
+    "name": "Sinerji FM",
+    "category": "Yerel",
+    "city": "Tokat",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8158/stream"
+  },
+  {
+    "id": "101turhalfm",
+    "name": "101 Turhal FM",
+    "category": "Yerel",
+    "city": "Tokat",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9466/stream"
+  },
+  {
+    "id": "gunfm",
+    "name": "Gün FM",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://ssl120.radyotelekom.com.tr/8130/stream"
+  },
+  {
+    "id": "karadenizdalgafm",
+    "name": "Karadeniz Dalga FM",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://dinle.radyokaradeniz.com/stream?"
+  },
+  {
+    "id": "kuzeyfm",
+    "name": "Kuzey FM",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://yayin1.yayindakiler.com:3028/stream"
+  },
+  {
+    "id": "radyobordomavifm",
+    "name": "Radyo Bordo Mavi FM",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://ip169.ozelip.com:10975/;"
+  },
+  {
+    "id": "radyokadirga",
+    "name": "Radyo Kadirga",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://radyo.yayin.com.tr:5108/;"
+  },
+  {
+    "id": "radyoktu",
+    "name": "Radyo KTÜ",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://sslyayin.netyayin.net/radyoktu/stream?/;stream.mp3"
+  },
+  {
+    "id": "trabzonradyo",
+    "name": "Trabzon Radyo",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8038/stream"
+  },
+  {
+    "id": "trabzonradyo910",
+    "name": "Trabzon Radyo 91.0",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "http://stream.turkiyeradyolari.com/8038/stream"
+  },
+  {
+    "id": "yildizfmtrabzon",
+    "name": "Yıldız FM Trabzon",
+    "category": "Yerel",
+    "city": "Trabzon",
+    "streamUrl": "https://yildizfm.80.yayin.com.tr/;stream.mp3"
+  },
+  {
+    "id": "tunceliradyobaris",
+    "name": "Tunceli Radyo Barış",
+    "category": "Yerel",
+    "city": "Tunceli",
+    "streamUrl": "https://sslyayin.netyayin.net/8510/stream/;stream.mp3"
+  },
+  {
+    "id": "keyfradyo",
+    "name": "Keyf Radyo",
+    "category": "Yerel",
+    "city": "Uşak",
+    "streamUrl": "https://radyokeyf.com.tr/uploads/mp3/track_698467692df5a.mp3"
+  },
+  {
+    "id": "ozlemfm",
+    "name": "Özlem FM",
+    "category": "Yerel",
+    "city": "Uşak",
+    "streamUrl": "http://streamtr.turkiyeradyolari.com:15124/stream"
+  },
+  {
+    "id": "ozlemfmusak",
+    "name": "Özlem Fm Uşak",
+    "category": "Yerel",
+    "city": "Uşak",
+    "streamUrl": "https://stream.turkiyeradyolari.com/ozlemfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyosevtek",
+    "name": "Radyo Sevtek",
+    "category": "Yerel",
+    "city": "Uşak",
+    "streamUrl": "https://sevtekfm.ozelip.com:8020/stream"
+  },
+  {
+    "id": "ugurfm",
+    "name": "Uğur FM",
+    "category": "Yerel",
+    "city": "Uşak",
+    "streamUrl": "https://radyo.yayin.com.tr:4256/;"
+  },
+  {
+    "id": "usaksesfm",
+    "name": "Uşak Ses FM",
+    "category": "Yerel",
+    "city": "Uşak",
+    "streamUrl": "https://yayin.sesfm.com.tr/sesfm/stream?icy=http/;stream.mp3"
+  },
+  {
+    "id": "ilacfm",
+    "name": "İlaç FM",
+    "category": "Yerel",
+    "city": "Van",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8160/stream"
+  },
+  {
+    "id": "ilacradyo",
+    "name": "İlaç Radyo",
+    "category": "Yerel",
+    "city": "Van",
+    "streamUrl": "https://ilacgibiradyo.ozelip.com/9798/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyotamara",
+    "name": "Radyo Tamara",
+    "category": "Yerel",
+    "city": "Van",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8080/stream"
+  },
+  {
+    "id": "radyovan",
+    "name": "Radyo Van",
+    "category": "Yerel",
+    "city": "Van",
+    "streamUrl": "https://stream.turkiyeradyolari.com/8036/stream"
+  },
+  {
+    "id": "tutkuradyo",
+    "name": "Tutku Radyo",
+    "category": "Yerel",
+    "city": "Van",
+    "streamUrl": "https://stream.turkiyeradyolari.com:9460/stream"
+  },
+  {
+    "id": "yalovagozdefm",
+    "name": "Yalova Gözde Fm",
+    "category": "Yerel",
+    "city": "Yalova",
+    "streamUrl": "https://gozdefm.80.yayin.com.tr/;stream.mp3"
+  },
+  {
+    "id": "erayfm",
+    "name": "Eray FM",
+    "category": "Yerel",
+    "city": "Yozgat",
+    "streamUrl": "https://erayfm.ozelip.com/8072/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyomastika",
+    "name": "Radyo Mastika",
+    "category": "Yerel",
+    "city": "Yozgat",
+    "streamUrl": "https://mastika1.80.yayin.com.tr/stream?/;stream.mp3"
+  },
+  {
+    "id": "yozgatfm",
+    "name": "Yozgat FM",
+    "category": "Yerel",
+    "city": "Yozgat",
+    "streamUrl": "https://sslyayin.netyayin.net:10921/stream"
+  },
+  {
+    "id": "devrekfm",
+    "name": "Devrek FM",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://stream.turkiyeradyolari.com:8116/stream"
+  },
+  {
+    "id": "devrekfm930",
+    "name": "Devrek Fm 93.0",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://live.sinirsizhost.com.tr/8008/stream?/;stream.mp3"
+  },
+  {
+    "id": "enerjifm",
+    "name": "Enerji FM",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://enerjifm.80.yayin.com.tr/stream?/;stream.mp3"
+  },
+  {
+    "id": "magicfm",
+    "name": "Magic FM",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://radyo.yayindakiler.com:3032/;"
+  },
+  {
+    "id": "radyoeregli",
+    "name": "Radyo Ereğli",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://stream.turkiyeradyolari.com/sonixfm/stream?/;stream.mp3"
+  },
+  {
+    "id": "radyogeneral",
+    "name": "Radyo General",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://anadolu.liderhost.com.tr/9342/stream?"
+  },
+  {
+    "id": "radyokulupzonguldak",
+    "name": "Radyo Kulüp Zonguldak",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://radyo.yayin.com.tr:5894/;"
+  },
+  {
+    "id": "zonguldakdemokratfm",
+    "name": "Zonguldak Demokrat Fm",
+    "category": "Yerel",
+    "city": "Zonguldak",
+    "streamUrl": "https://sonic.dcnet.com.tr/8078/stream?"
+  }
+]
