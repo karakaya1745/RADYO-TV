@@ -3,229 +3,335 @@
     "id": "alemfm",
     "name": "Alem FM",
     "category": "Pop",
-    "streamUrl": "https://turkmedya.radyotvonline.net/alemfmaac"
+    "streamUrl": "https://turkmedya.radyotvonline.net/alemfmaac",
+    "whatsapp": "0536 901 89 02",
+    "requestPhone": "0212 473 20 00",
+    "website": "https://www.alemfm.com",
+    "instagram": "@alemfmcom"
   },
   {
     "id": "fenomenclubbin",
     "name": "Fenomen Clubbin",
     "category": "Pop",
-    "streamUrl": "https://live.radyofenomen.com/fenomenclubbin/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomenclubbin/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fenomenkarisik",
     "name": "Fenomen Karışık",
     "category": "Pop",
-    "streamUrl": "https://live.radyofenomen.com/fenomenkarisik/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomenkarisik/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fenomenturk",
     "name": "Fenomen Türk",
     "category": "Pop",
-    "streamUrl": "https://live.radyofenomen.com/fenomenturk/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomenturk/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "joyfm",
     "name": "Joy FM",
     "category": "Pop",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FM.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FM.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "joyturk",
     "name": "Joy Türk",
     "category": "Pop",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK128AAC.aac"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK128AAC.aac",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com",
+    "instagram": "@joyturkradyo"
   },
   {
     "id": "kafaradyo",
     "name": "Kafa Radyo",
     "category": "Pop",
-    "streamUrl": "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
+    "streamUrl": "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8",
+    "whatsapp": "0532 172 52 32",
+    "website": "https://kafaradyo.com",
+    "instagram": "@kafaradyo"
   },
   {
     "id": "kralfm",
     "name": "Kral FM",
     "category": "Pop",
-    "streamUrl": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8"
+    "streamUrl": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+    "whatsapp": "0532 703 92 00",
+    "requestPhone": "0212 335 00 00",
+    "website": "https://www.kralmuzik.com.tr"
   },
   {
     "id": "kralpop",
     "name": "Kral Pop",
     "category": "Pop",
-    "streamUrl": "https://dygedge2.radyotvonline.net/kralpop/playlist.m3u8"
+    "streamUrl": "https://dygedge2.radyotvonline.net/kralpop/playlist.m3u8",
+    "requestPhone": "0212 335 00 00",
+    "website": "https://www.kralmuzik.com.tr",
+    "instagram": "@kralpop"
   },
   {
     "id": "metrofm",
     "name": "Metro FM",
     "category": "Pop",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "number1petrolofisi",
     "name": "Number 1 Petrol Ofisi",
     "category": "Pop",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/32_Number1_Petrolofisi.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/32_Number1_Petrolofisi.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "powerfm",
     "name": "Power FM",
     "category": "Pop",
-    "streamUrl": "https://listen.powerapp.com.tr/powerfm/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerfm/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr/powerfm",
+    "instagram": "@powerfm_100"
   },
   {
     "id": "powergreece",
     "name": "Power Greece",
     "category": "Pop",
-    "streamUrl": "https://listen.powerapp.com.tr/powergreece/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powergreece/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerpop",
     "name": "Power Pop",
     "category": "Pop",
-    "streamUrl": "https://listen.powerapp.com.tr/powerpop/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerpop/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerturk",
     "name": "Power Türk",
     "category": "Pop",
-    "streamUrl": "https://listen.powerapp.com.tr/powerturk/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerturk/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr/powerturk",
+    "instagram": "@powerturk.fm"
   },
   {
     "id": "powerturkdance",
     "name": "Power Türk Dance",
     "category": "Pop",
-    "streamUrl": "https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr/powerturk",
+    "instagram": "@powerturk.fm"
   },
   {
     "id": "powerturkfm",
     "name": "Power Türk FM",
     "category": "Pop",
-    "streamUrl": "https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8"
+    "streamUrl": "https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr/powerturk",
+    "instagram": "@powerturk.fm"
   },
   {
     "id": "power",
     "name": "Power+",
     "category": "Pop",
-    "streamUrl": "https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "radyofenomen",
     "name": "Radyo Fenomen",
     "category": "Pop",
-    "streamUrl": "https://live.radyofenomen.com/fenomen/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomen/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "radyomydonose",
     "name": "Radyo Mydonose",
     "category": "Pop",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MYDONOSE_TURK128AAC.aac"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MYDONOSE_TURK128AAC.aac",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "radyoviva",
     "name": "Radyo Viva",
     "category": "Pop",
-    "streamUrl": "https://radyoviva.radyotvonline.net/radyovivaaac"
+    "streamUrl": "https://radyoviva.radyotvonline.net/radyovivaaac",
+    "whatsapp": "0534 521 09 06",
+    "website": "https://www.radyoviva.com.tr",
+    "instagram": "@radyoviva"
   },
   {
     "id": "showradyo",
     "name": "Show Radyo",
     "category": "Pop",
-    "streamUrl": "https://showradyo.radyotvonline.net/showradyoaac"
+    "streamUrl": "https://showradyo.radyotvonline.net/showradyoaac",
+    "whatsapp": "0535 830 59 59",
+    "website": "https://www.showradyo.com.tr",
+    "instagram": "@showradyo"
   },
   {
     "id": "superfm",
     "name": "Süper FM",
     "category": "Pop",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_ITUNES.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_ITUNES.mp3",
+    "requestPhone": "0212 368 62 12",
+    "website": "https://karnaval.com"
   },
   {
     "id": "virginradio",
     "name": "Virgin Radio",
     "category": "Pop",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com",
+    "instagram": "@virginradiotr"
   },
   {
     "id": "powerlove",
     "name": "Power Love",
     "category": "Slow",
-    "streamUrl": "https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "radyo7slow",
     "name": "Radyo 7 | Slow",
     "category": "Slow",
-    "streamUrl": "http://37.247.98.8/stream/27/"
+    "streamUrl": "http://37.247.98.8/stream/27/",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "showakustik",
     "name": "Show Akustik",
     "category": "Slow",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_akustik.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_akustik.m3u8",
+    "whatsapp": "0535 830 59 59",
+    "website": "https://www.showradyo.com.tr",
+    "instagram": "@showradyo"
   },
   {
     "id": "slowturk",
     "name": "Slow Türk",
     "category": "Slow",
-    "streamUrl": "https://radyo.duhnet.tv/ak_dtvh_slowturk"
+    "streamUrl": "https://radyo.duhnet.tv/ak_dtvh_slowturk",
+    "whatsapp": "0549 659 66 00",
+    "requestPhone": "0216 556 90 00",
+    "website": "https://www.slowturk.com.tr",
+    "instagram": "@slowturkradyo"
   },
   {
     "id": "turkuvazefsane",
     "name": "Turkuvaz Efsane",
     "category": "Slow",
-    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8"
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8",
+    "whatsapp": "0505 188 30 00",
+    "requestPhone": "0212 354 30 00",
+    "website": "https://www.turkuvazradyolar.com",
+    "instagram": "@radyoturkuvaz"
   },
   {
     "id": "ahaberradyo",
     "name": "A Haber Radyo",
     "category": "Haber",
-    "streamUrl": "https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8"
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8",
+    "requestPhone": "0212 354 30 00",
+    "website": "https://www.turkuvazradyolar.com"
   },
   {
     "id": "asporradyo",
     "name": "A Spor Radyo",
     "category": "Haber",
-    "streamUrl": "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8"
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8",
+    "requestPhone": "0212 354 30 00",
+    "website": "https://www.turkuvazradyolar.com"
   },
   {
     "id": "cnnturkradyo",
     "name": "CNN Türk Radyo",
     "category": "Haber",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8",
+    "whatsapp": "0530 918 69 18",
+    "requestPhone": "0212 413 56 00",
+    "website": "https://www.cnnturk.com",
+    "instagram": "@cnnturk"
   },
   {
     "id": "meteorolojininsesiradyosu",
     "name": "Meteorolojinin Sesi Radyosu",
     "category": "Haber",
-    "streamUrl": "https://radyomgm.canliyayinda.com/;"
+    "streamUrl": "https://radyomgm.canliyayinda.com/;",
+    "requestPhone": "0312 302 25 25",
+    "instagram": "@meteorolojininsesiradyo"
   },
   {
     "id": "ntvradyo",
     "name": "NTV Radyo",
     "category": "Haber",
-    "streamUrl": "https://dygedge.radyotvonline.net/ntvradyo/playlist.m3u8"
+    "streamUrl": "https://dygedge.radyotvonline.net/ntvradyo/playlist.m3u8",
+    "requestPhone": "0212 335 00 00",
+    "website": "https://www.ntvradyo.com.tr",
+    "instagram": "@ntvradyo"
   },
   {
     "id": "radyospor",
     "name": "Radyo Spor",
     "category": "Haber",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8",
+    "requestPhone": "0212 363 04 04",
+    "website": "https://radyospor.com",
+    "instagram": "@radyospor"
   },
   {
     "id": "radyotrafik",
     "name": "Radyo Trafik",
     "category": "Haber",
-    "streamUrl": "https://wowza1.radyotvonline.com/saran/trafik.stream/playlist.m3u8"
+    "streamUrl": "https://wowza1.radyotvonline.com/saran/trafik.stream/playlist.m3u8",
+    "whatsapp": "0543 363 04 15",
+    "requestPhone": "0212 363 04 14",
+    "website": "https://www.radyotrafik.com"
   },
   {
     "id": "radyotrafikturkiye",
     "name": "Radyo Trafik Türkiye",
     "category": "Haber",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyotrafikmarmara/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyotrafikmarmara/playlist.m3u8",
+    "whatsapp": "0543 363 04 15",
+    "requestPhone": "0212 363 04 14",
+    "website": "https://www.radyotrafik.com"
   },
   {
     "id": "trtradyohaber",
     "name": "TRT Radyo Haber",
     "category": "Haber",
-    "streamUrl": "https://rd-trtradyohaber.medya.trt.com.tr/master.m3u8"
+    "streamUrl": "https://rd-trtradyohaber.medya.trt.com.tr/master.m3u8",
+    "requestPhone": "0312 463 31 70",
+    "website": "https://radyo.trt.net.tr"
   },
   {
     "id": "arabeskfm",
@@ -237,13 +343,19 @@
     "id": "damarfm",
     "name": "Damar FM",
     "category": "Arabesk",
-    "streamUrl": "http://yayin.damarfm.com:8080/;?type=mp3"
+    "streamUrl": "http://yayin.damarfm.com:8080/;?type=mp3",
+    "website": "https://www.damarfm.com",
+    "instagram": "@damarfm"
   },
   {
     "id": "kalpfm",
     "name": "Kalp FM",
     "category": "Arabesk",
-    "streamUrl": "https://yayin.kalpfm.com:8080/stream"
+    "streamUrl": "https://yayin.kalpfm.com:8080/stream",
+    "whatsapp": "0212 925 25 25",
+    "requestPhone": "0212 925 50 44",
+    "website": "https://kalpfm.com",
+    "instagram": "@kalpfmcom"
   },
   {
     "id": "lokumfm",
@@ -255,19 +367,27 @@
     "id": "radyoalaturka",
     "name": "Radyo Alaturka",
     "category": "Arabesk",
-    "streamUrl": "https://yayin.jumboserver.net:9100/stream"
+    "streamUrl": "https://yayin.jumboserver.net:9100/stream",
+    "website": "https://www.radyoalaturka.com.tr",
+    "instagram": "@radyoalaturka91"
   },
   {
     "id": "radyo7arabesk",
     "name": "Radyo 7 | Arabesk",
     "category": "Arabesk",
-    "streamUrl": "http://37.247.98.8/stream/19/"
+    "streamUrl": "http://37.247.98.8/stream/19/",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "karadenizfm",
     "name": "Karadeniz FM",
     "category": "Türkü",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8",
+    "requestPhone": "0212 912 30 30",
+    "website": "https://www.karadenizfm.com.tr",
+    "instagram": "@karadenizfm"
   },
   {
     "id": "radyokolayli",
@@ -279,31 +399,45 @@
     "id": "radyoseymen",
     "name": "Radyo Seymen",
     "category": "Türkü",
-    "streamUrl": "https://yayin.radyoseymen.com.tr:1070/stream"
+    "streamUrl": "https://yayin.radyoseymen.com.tr:1070/stream",
+    "whatsapp": "0532 573 10 70",
+    "website": "https://radyoseymen.com.tr",
+    "instagram": "@radyoseymenresmi"
   },
   {
     "id": "radyovivaturku",
     "name": "Radyo Viva Türkü",
     "category": "Türkü",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_turku.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_turku.m3u8",
+    "whatsapp": "0534 521 09 06",
+    "website": "https://www.radyoviva.com.tr",
+    "instagram": "@radyoviva"
   },
   {
     "id": "radyo7turku",
     "name": "Radyo 7 | Türkü",
     "category": "Türkü",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "trtturku",
     "name": "TRT Türkü",
     "category": "Türkü",
-    "streamUrl": "https://rd-trtturku.medya.trt.com.tr/master.m3u8"
+    "streamUrl": "https://rd-trtturku.medya.trt.com.tr/master.m3u8",
+    "whatsapp": "0505 756 02 13",
+    "requestPhone": "444 2 404",
+    "website": "https://radyo.trt.net.tr"
   },
   {
     "id": "palnostalji",
     "name": "Pal Nostalji",
     "category": "Nostalji",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8",
+    "requestPhone": "0216 909 37 45",
+    "website": "https://paldigital.com.tr"
   },
   {
     "id": "radyoarmoni",
@@ -321,43 +455,61 @@
     "id": "radyo45lik",
     "name": "Radyo 45lik",
     "category": "Nostalji",
-    "streamUrl": "https://stream.radyo45lik.com:4545/stream"
+    "streamUrl": "https://stream.radyo45lik.com:4545/stream",
+    "whatsapp": "0212 945 45 45",
+    "website": "https://radyo45lik.com",
+    "instagram": "@radyo45lik"
   },
   {
     "id": "radyoturkuvaz",
     "name": "Radyo Turkuvaz",
     "category": "Resmi",
-    "streamUrl": "https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8"
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8",
+    "whatsapp": "0505 188 30 00",
+    "requestPhone": "0212 354 30 00",
+    "website": "https://www.turkuvazradyolar.com",
+    "instagram": "@radyoturkuvaz"
   },
   {
     "id": "trtfm",
     "name": "TRT FM",
     "category": "Resmi",
-    "streamUrl": "https://rd-trtfm.medya.trt.com.tr/master.m3u8"
+    "streamUrl": "https://rd-trtfm.medya.trt.com.tr/master.m3u8",
+    "requestPhone": "444 1 112",
+    "website": "https://radyo.trt.net.tr",
+    "instagram": "@trtfm"
   },
   {
     "id": "trtnagme",
     "name": "TRT Nağme",
     "category": "Resmi",
-    "streamUrl": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8"
+    "streamUrl": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8",
+    "requestPhone": "444 2 405",
+    "website": "https://radyo.trt.net.tr"
   },
   {
     "id": "trtradyo1",
     "name": "TRT Radyo 1",
     "category": "Resmi",
-    "streamUrl": "https://rd-trtradyo1.medya.trt.com.tr/master.m3u8"
+    "streamUrl": "https://rd-trtradyo1.medya.trt.com.tr/master.m3u8",
+    "requestPhone": "444 2 401",
+    "website": "https://radyo.trt.net.tr"
   },
   {
     "id": "trtradyo3",
     "name": "TRT Radyo 3",
     "category": "Resmi",
-    "streamUrl": "https://rd-trtradyo3.medya.trt.com.tr/master.m3u8"
+    "streamUrl": "https://rd-trtradyo3.medya.trt.com.tr/master.m3u8",
+    "requestPhone": "444 2 403",
+    "website": "https://radyo.trt.net.tr"
   },
   {
     "id": "diyanetradyo",
     "name": "Diyanet Radyo",
     "category": "Dini",
-    "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8"
+    "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8",
+    "whatsapp": "0533 013 80 90",
+    "website": "https://diniyayinlar.diyanet.gov.tr"
   },
   {
     "id": "adanaefsaneradyo",
@@ -861,7 +1013,10 @@
     "name": "Radyo ODTÜ",
     "category": "Yerel",
     "city": "Ankara",
-    "streamUrl": "https://stream.radyoodtu.com.tr/canli;/;stream.mp3"
+    "streamUrl": "https://stream.radyoodtu.com.tr/canli;/;stream.mp3",
+    "requestPhone": "0312 210 30 30",
+    "website": "https://www.radyoodtu.com.tr",
+    "instagram": "@radyoodtu"
   },
   {
     "id": "radyoostim",
@@ -882,7 +1037,10 @@
     "name": "Radyo Trafik Ankara",
     "category": "Yerel",
     "city": "Ankara",
-    "streamUrl": "https://wowza1.radyotvonline.com/saran/radyotrafikankara.stream/playlist.m3u8"
+    "streamUrl": "https://wowza1.radyotvonline.com/saran/radyotrafikankara.stream/playlist.m3u8",
+    "whatsapp": "0544 911 10 08",
+    "requestPhone": "0312 911 10 07",
+    "website": "https://www.radyotrafik.com"
   },
   {
     "id": "radyotuzgolu",
@@ -896,7 +1054,10 @@
     "name": "Radyo 7 Ankara Havaları",
     "category": "Yerel",
     "city": "Ankara",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "alanyafm",
@@ -1505,7 +1666,9 @@
     "name": "Cem Radyo",
     "category": "Yerel",
     "city": "Erzincan",
-    "streamUrl": "https://erzincan.80.yayin.com.tr/;*.mp3"
+    "streamUrl": "https://erzincan.80.yayin.com.tr/;*.mp3",
+    "website": "https://www.cemradyo.com",
+    "instagram": "@cemradyo"
   },
   {
     "id": "erzincandostradyo",
@@ -1869,14 +2032,20 @@
     "name": "Baba Radyo 105.6",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://officialbabaradyo.radyotvonline.net/babaofficial?/;stream.mp3"
+    "streamUrl": "https://officialbabaradyo.radyotvonline.net/babaofficial?/;stream.mp3",
+    "whatsapp": "0543 770 70 70",
+    "requestPhone": "0212 251 76 77",
+    "website": "https://www.babaradyo.com",
+    "instagram": "@babaradyo"
   },
   {
     "id": "babyjoy",
     "name": "Baby Joy",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC009_SO1AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "bafrabarisfm",
@@ -1918,7 +2087,10 @@
     "name": "Best of Number 1",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/29_Number1_BEST_OF.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/29_Number1_BEST_OF.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "bizimfmsile",
@@ -1946,7 +2118,10 @@
     "name": "Bloomberg HT Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo?/;stream.mp3"
+    "streamUrl": "https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo?/;stream.mp3",
+    "whatsapp": "0536 266 81 81",
+    "requestPhone": "0212 313 60 00",
+    "website": "https://www.bloomberghtradyo.com"
   },
   {
     "id": "bluekaradenizradyo",
@@ -1995,7 +2170,9 @@
     "name": "Diyanet Kur’an Radyosu",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8"
+    "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8",
+    "whatsapp": "0533 013 80 90",
+    "website": "https://diniyayinlar.diyanet.gov.tr"
   },
   {
     "id": "dolunayfm",
@@ -2009,7 +2186,9 @@
     "name": "Dream Türk",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://radyo.duhnet.tv/dreamturk?/;stream.mp3"
+    "streamUrl": "https://radyo.duhnet.tv/dreamturk?/;stream.mp3",
+    "website": "https://www.dreamturk.com.tr",
+    "instagram": "@dreamturktv"
   },
   {
     "id": "efkarfm",
@@ -2058,7 +2237,10 @@
     "name": "Erkam Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://api-tv5.yayin.com.tr:8002/mp3?/;stream.mp3"
+    "streamUrl": "https://api-tv5.yayin.com.tr:8002/mp3?/;stream.mp3",
+    "requestPhone": "0216 310 80 00",
+    "website": "https://www.erkamradyo.com",
+    "instagram": "@erkamradyo"
   },
   {
     "id": "evrenselfm",
@@ -2072,35 +2254,45 @@
     "name": "Fenomen Afro",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://rdfenlive.mediatriple.net/fenomen/fenomenafro/playlist.m3u8"
+    "streamUrl": "https://rdfenlive.mediatriple.net/fenomen/fenomenafro/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fenomenakustik",
     "name": "Fenomen Akustik",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://live.radyofenomen.com/fenomenakustik/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomenakustik/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fenomendans",
     "name": "Fenomen Dans",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://rdfenlive.mediatriple.net/fenomen/fenomendans/playlist.m3u8"
+    "streamUrl": "https://rdfenlive.mediatriple.net/fenomen/fenomendans/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fenomenkpop",
     "name": "Fenomen K-Pop",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://live.radyofenomen.com/fenomenkpop/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomenkpop/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fenomenpop",
     "name": "Fenomen Pop",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://live.radyofenomen.com/fenomenpop/abr/playlist.m3u8"
+    "streamUrl": "https://live.radyofenomen.com/fenomenpop/abr/playlist.m3u8",
+    "website": "https://www.radyofenomen.com",
+    "instagram": "@radyofenomen"
   },
   {
     "id": "fgslow",
@@ -2156,7 +2348,9 @@
     "name": "Habertürk Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://haberturkradyo.radyotvonline.net/haberturkradyo?/;stream.mp3"
+    "streamUrl": "https://haberturkradyo.radyotvonline.net/haberturkradyo?/;stream.mp3",
+    "requestPhone": "0212 313 60 00",
+    "website": "https://www.haberturkradyo.com.tr"
   },
   {
     "id": "halkradyo",
@@ -2184,42 +2378,60 @@
     "name": "İstanbul FM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8"
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8",
+    "whatsapp": "0544 886 18 86",
+    "website": "https://www.istanbulfm.com.tr",
+    "instagram": "@istanbulfm"
   },
   {
     "id": "istanbulfmakustik",
     "name": "İstanbul FM Akustik",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8"
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8",
+    "whatsapp": "0544 886 18 86",
+    "website": "https://www.istanbulfm.com.tr",
+    "instagram": "@istanbulfm"
   },
   {
     "id": "istanbulfmalaturka",
     "name": "İstanbul FM Alaturka",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8"
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8",
+    "whatsapp": "0544 886 18 86",
+    "website": "https://www.istanbulfm.com.tr",
+    "instagram": "@istanbulfm"
   },
   {
     "id": "istanbulfmfantezi",
     "name": "İstanbul FM Fantezi",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8"
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8",
+    "whatsapp": "0544 886 18 86",
+    "website": "https://www.istanbulfm.com.tr",
+    "instagram": "@istanbulfm"
   },
   {
     "id": "istanbulfmnostalji",
     "name": "İstanbul FM Nostalji",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/playlist.m3u8"
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/playlist.m3u8",
+    "whatsapp": "0544 886 18 86",
+    "website": "https://www.istanbulfm.com.tr",
+    "instagram": "@istanbulfm"
   },
   {
     "id": "istanbulfmslow",
     "name": "İstanbul FM Slow",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8"
+    "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8",
+    "whatsapp": "0544 886 18 86",
+    "website": "https://www.istanbulfm.com.tr",
+    "instagram": "@istanbulfm"
   },
   {
     "id": "istanbulkupefm",
@@ -2233,21 +2445,29 @@
     "name": "Joy Jazz",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_JAZZ128AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_JAZZ128AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "joyturkakustik",
     "name": "Joy Türk Akustik",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com",
+    "instagram": "@joyturkradyo"
   },
   {
     "id": "joyturkrock",
     "name": "Joy Türk Rock",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK128AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK128AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com",
+    "instagram": "@joyturkradyo"
   },
   {
     "id": "karadenizakustikfm",
@@ -2296,7 +2516,10 @@
     "name": "Kral Pop Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://dygedge.radyotvonline.net/kralpop/playlist.m3u8"
+    "streamUrl": "https://dygedge.radyotvonline.net/kralpop/playlist.m3u8",
+    "requestPhone": "0212 335 00 00",
+    "website": "https://www.kralmuzik.com.tr",
+    "instagram": "@kralpop"
   },
   {
     "id": "kuradyo",
@@ -2317,7 +2540,10 @@
     "name": "Lig Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://ligradyo.radyotvonline.net"
+    "streamUrl": "https://ligradyo.radyotvonline.net",
+    "requestPhone": "0212 473 20 00",
+    "website": "https://www.turkmedya.com.tr/ligradyo",
+    "instagram": "@ligradyo"
   },
   {
     "id": "literalradio",
@@ -2373,7 +2599,9 @@
     "name": "Meteorolojinin Sesi",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://radyo.yayin.com.tr:6227/;"
+    "streamUrl": "https://radyo.yayin.com.tr:6227/;",
+    "requestPhone": "0312 302 25 25",
+    "instagram": "@meteorolojininsesiradyo"
   },
   {
     "id": "metropolfm",
@@ -2422,126 +2650,179 @@
     "name": "NTV Spor Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://ssldyg.radyotvonline.com/smil/smil:ntvspor.smil/playlist.m3u8"
+    "streamUrl": "https://ssldyg.radyotvonline.com/smil/smil:ntvspor.smil/playlist.m3u8",
+    "requestPhone": "0212 335 00 00",
+    "website": "https://www.ntvradyo.com.tr"
   },
   {
     "id": "numberoneturk",
     "name": "Number One Türk",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/00_Number1_Turk_FM.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/00_Number1_Turk_FM.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "numberoneturkdamar",
     "name": "Number One Türk Damar",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/20_Number1_Turk_Damar.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/20_Number1_Turk_Damar.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "numberoneturkdoksanlar",
     "name": "Number One Türk Doksanlar",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/04_Number1_Turk_90.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/04_Number1_Turk_90.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "numberoneturkslow",
     "name": "Number One Türk Slow",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/03_Number1_Turk_Slow.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/03_Number1_Turk_Slow.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1classic",
     "name": "Number 1 Classic",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/08_Number1_Classic.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/08_Number1_Classic.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1dance",
     "name": "Number 1 Dance",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/06_Number1_Dance.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/06_Number1_Dance.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1deephouse",
     "name": "Number 1 Deep House",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/09_Number1_Deephouse.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/09_Number1_Deephouse.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1disco",
     "name": "Number 1 Disco",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/28_Number1_Disco.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/28_Number1_Disco.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1ellerhavaya",
     "name": "Number 1 Eller Havaya",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/05_Number1_Turk_Eller_Havaya.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/05_Number1_Turk_Eller_Havaya.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1ertugrulozkok",
     "name": "Number 1 Ertuğrul Özkök",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/21_Number1_DJ_OZKOK.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/21_Number1_DJ_OZKOK.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1fm",
     "name": "Number 1 Fm",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net//Number1Media/01_Number1Fm.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net//Number1Media/01_Number1Fm.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1greek",
     "name": "Number 1 Greek",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/13_Number1_Greek.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/13_Number1_Greek.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1heart",
     "name": "Number 1 Heart",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/10_Number1_Heart.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/10_Number1_Heart.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1jazz",
     "name": "Number 1 Jazz",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/22_Number1_Jazz.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/22_Number1_Jazz.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1lounge",
     "name": "Number 1 Lounge",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/12_Number1_Lounge.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/12_Number1_Lounge.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1rock",
     "name": "Number 1 Rock",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/15_Number1_Rock.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/15_Number1_Rock.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "number1rb",
     "name": "Number 1 R&B",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/17_Number1_RnB.stream/playlist.m3u8"
+    "streamUrl": "https://eustr75.mediatriple.net/Number1Media/17_Number1_RnB.stream/playlist.m3u8",
+    "requestPhone": "0216 425 36 40",
+    "website": "https://www.numberone.com.tr",
+    "instagram": "@number1official"
   },
   {
     "id": "odearadyo",
@@ -2569,56 +2850,72 @@
     "name": "Pal Doğa",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://stream.rcast.net/200259?/;stream.mp3"
+    "streamUrl": "https://stream.rcast.net/200259?/;stream.mp3",
+    "requestPhone": "0216 909 37 45",
+    "website": "https://paldigital.com.tr"
   },
   {
     "id": "palfm",
     "name": "Pal FM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/palfm/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palfm/playlist.m3u8",
+    "requestPhone": "0216 909 37 45",
+    "website": "https://paldigital.com.tr"
   },
   {
     "id": "palorient",
     "name": "Pal Orient",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/palorient/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palorient/playlist.m3u8",
+    "requestPhone": "0216 909 37 45",
+    "website": "https://paldigital.com.tr"
   },
   {
     "id": "palslow",
     "name": "Pal Slow",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://ssldyg.radyotvonline.com/live/pallegend.stream/playlist.m3u8"
+    "streamUrl": "https://ssldyg.radyotvonline.com/live/pallegend.stream/playlist.m3u8",
+    "requestPhone": "0216 909 37 45",
+    "website": "https://paldigital.com.tr"
   },
   {
     "id": "palstation",
     "name": "Pal Station",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8",
+    "requestPhone": "0216 909 37 45",
+    "website": "https://paldigital.com.tr"
   },
   {
     "id": "parkfm",
     "name": "Park FM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://stream.netradyom.com/listen/parkfm/radio.mp3/;stream.mp3"
+    "streamUrl": "https://stream.netradyom.com/listen/parkfm/radio.mp3/;stream.mp3",
+    "requestPhone": "0312 276 03 02",
+    "website": "https://parkfm.net"
   },
   {
     "id": "polisradyosu",
     "name": "Polis Radyosu",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://m.egm.gov.tr:8093/stream?/;stream.mp3"
+    "streamUrl": "https://m.egm.gov.tr:8093/stream?/;stream.mp3",
+    "website": "https://www.polisradyosu.pol.tr",
+    "instagram": "@polisradyosutr"
   },
   {
     "id": "polisradyosutsm",
     "name": "Polis Radyosu TSM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://m.egm.gov.tr:8093/;"
+    "streamUrl": "https://m.egm.gov.tr:8093/;",
+    "website": "https://www.polisradyosu.pol.tr",
+    "instagram": "@polisradyosutr"
   },
   {
     "id": "popbesk",
@@ -2646,70 +2943,100 @@
     "name": "PowerTürk En İyiler",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerpop/mpeg/icecast.audio?/;stream.mp3"
+    "streamUrl": "https://listen.powerapp.com.tr/powerpop/mpeg/icecast.audio?/;stream.mp3",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr/powerturk",
+    "instagram": "@powerturk.fm"
   },
   {
     "id": "powerturkrap",
     "name": "PowerTürk Rap",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerturkrap/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerturkrap/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr/powerturk",
+    "instagram": "@powerturk.fm"
   },
   {
     "id": "powerdance",
     "name": "Power Dance",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerdeep",
     "name": "Power Deep",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerdeep/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerdeep/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerearth",
     "name": "Power Earth",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powergold",
     "name": "Power Gold",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://live.powerapp.com.tr/powergold/abr/playlist.m3u8"
+    "streamUrl": "https://live.powerapp.com.tr/powergold/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerhiphoprb",
     "name": "Power HipHop R&B",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerjazz",
     "name": "Power Jazz",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powersmoothjazz/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powersmoothjazz/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powersmooth",
     "name": "Power Smooth",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powersmooth/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powersmooth/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "powerxlfm",
     "name": "Power XL Fm",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.powerapp.com.tr/powerextralounge/abr/playlist.m3u8"
+    "streamUrl": "https://listen.powerapp.com.tr/powerextralounge/abr/playlist.m3u8",
+    "requestPhone": "0216 554 04 00",
+    "website": "https://www.powerapp.com.tr",
+    "instagram": "@powerappmusic"
   },
   {
     "id": "radiolight",
@@ -2737,7 +3064,9 @@
     "name": "Radio Mydonose",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "radioveronika",
@@ -2758,7 +3087,11 @@
     "name": "Radyovizyon",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://stream.netradyom.com/radio/9300/radio.mp3"
+    "streamUrl": "https://stream.netradyom.com/radio/9300/radio.mp3",
+    "whatsapp": "0545 285 93 93",
+    "requestPhone": "0312 285 93 93",
+    "website": "https://radyovizyon.com.tr",
+    "instagram": "@radyovizyon93"
   },
   {
     "id": "radyoaltinbas",
@@ -2814,7 +3147,9 @@
     "name": "Radyo Bilkent",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://stream.netradyom.com/listen/radyobilkent/radio.mp3"
+    "streamUrl": "https://stream.netradyom.com/listen/radyobilkent/radio.mp3",
+    "website": "https://www.radyobilkent.com",
+    "instagram": "@radyobilkent"
   },
   {
     "id": "radyoboombox",
@@ -2842,7 +3177,10 @@
     "name": "Radyo D",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8",
+    "whatsapp": "0549 204 01 04",
+    "requestPhone": "0212 413 53 11",
+    "website": "https://www.radyod.com"
   },
   {
     "id": "radyodesibel",
@@ -2891,7 +3229,10 @@
     "name": "Radyo Eksen",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://ssldyg.radyotvonline.com/pozitif/smil:eksen.smil/playlist.m3u8"
+    "streamUrl": "https://ssldyg.radyotvonline.com/pozitif/smil:eksen.smil/playlist.m3u8",
+    "requestPhone": "0212 304 08 66",
+    "website": "https://radioeksen.com",
+    "instagram": "@radyoeksen"
   },
   {
     "id": "radyofeza",
@@ -2926,7 +3267,10 @@
     "name": "Radyo Gol",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/radyogol?/;stream.mp3"
+    "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/radyogol?/;stream.mp3",
+    "whatsapp": "0212 273 10 10",
+    "website": "https://www.radyogol.com.tr",
+    "instagram": "@radyogol"
   },
   {
     "id": "radyogonulfm",
@@ -3087,7 +3431,10 @@
     "name": "Radyo Trafik İstanbul",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyotrafik/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/radyotrafik/playlist.m3u8",
+    "whatsapp": "0543 363 04 15",
+    "requestPhone": "0212 363 04 14",
+    "website": "https://www.radyotrafik.com"
   },
   {
     "id": "radyotrend",
@@ -3164,35 +3511,50 @@
     "name": "Radyo Viva Club",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_club.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_club.m3u8",
+    "whatsapp": "0534 521 09 06",
+    "website": "https://www.radyoviva.com.tr",
+    "instagram": "@radyoviva"
   },
   {
     "id": "radyovivaefkar",
     "name": "Radyo Viva Efkar",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_efkar.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_efkar.m3u8",
+    "whatsapp": "0534 521 09 06",
+    "website": "https://www.radyoviva.com.tr",
+    "instagram": "@radyoviva"
   },
   {
     "id": "radyovivatrendpop",
     "name": "Radyo Viva Trend Pop",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_pop.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_pop.m3u8",
+    "whatsapp": "0534 521 09 06",
+    "website": "https://www.radyoviva.com.tr",
+    "instagram": "@radyoviva"
   },
   {
     "id": "radyovivaturka",
     "name": "Radyo Viva Turka",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_turca.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/viva_turca.m3u8",
+    "whatsapp": "0534 521 09 06",
+    "website": "https://www.radyoviva.com.tr",
+    "instagram": "@radyoviva"
   },
   {
     "id": "radyovoyage",
     "name": "Radyo Voyage",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://voyagewmp.radyotvonline.com:80/stream"
+    "streamUrl": "https://voyagewmp.radyotvonline.com:80/stream",
+    "requestPhone": "0212 304 06 60",
+    "website": "https://www.radyovoyage.com",
+    "instagram": "@radyovoyage1074"
   },
   {
     "id": "radyoyuksel",
@@ -3220,63 +3582,90 @@
     "name": "Radyo 7",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "http://46.20.3.250/;?type=mp3"
+    "streamUrl": "http://46.20.3.250/;?type=mp3",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7kuranmeali",
     "name": "Radyo 7 Kuran Meali",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8"
+    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7nostalji",
     "name": "Radyo 7 Nostalji",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7pophit",
     "name": "Radyo 7 Pop Hit",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7tasavvuf",
     "name": "Radyo 7 Tasavvuf",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7tsm",
     "name": "Radyo 7 Tsm",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7home",
     "name": "Radyo 7 | Home",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "http://37.247.98.8/stream/20/"
+    "streamUrl": "http://37.247.98.8/stream/20/",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7kuranarapcameal",
     "name": "Radyo 7 – Kur’an Arapça & Meal",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8"
+    "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo7muslumferdiorhan",
     "name": "Radyo 7 – Müslüm, Ferdi, Orhan",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "radyo72",
@@ -3304,7 +3693,9 @@
     "name": "Retro Türk",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK128AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK128AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com"
   },
   {
     "id": "risaletradyo",
@@ -3318,7 +3709,9 @@
     "name": "Rock FM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://rockfm.rockfm.com.tr:9450/stream"
+    "streamUrl": "https://rockfm.rockfm.com.tr:9450/stream",
+    "requestPhone": "0212 925 50 44",
+    "website": "https://rockfm.com.tr"
   },
   {
     "id": "rockhits",
@@ -3353,35 +3746,51 @@
     "name": "Seyr FM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://sslyayin.netyayin.net/8024/stream"
+    "streamUrl": "https://sslyayin.netyayin.net/8024/stream",
+    "whatsapp": "0552 232 10 22",
+    "requestPhone": "0212 635 83 95",
+    "website": "https://seyrdijital.com",
+    "instagram": "@seyrfmradyo"
   },
   {
     "id": "showellerhavaya",
     "name": "Show Eller Havaya",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_ellerhavaya.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_ellerhavaya.m3u8",
+    "whatsapp": "0535 830 59 59",
+    "website": "https://www.showradyo.com.tr",
+    "instagram": "@showradyo"
   },
   {
     "id": "showslow",
     "name": "Show Slow",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_slow.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_slow.m3u8",
+    "whatsapp": "0535 830 59 59",
+    "website": "https://www.showradyo.com.tr",
+    "instagram": "@showradyo"
   },
   {
     "id": "showtrend",
     "name": "Show Trend",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_trend.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_trend.m3u8",
+    "whatsapp": "0535 830 59 59",
+    "website": "https://www.showradyo.com.tr",
+    "instagram": "@showradyo"
   },
   {
     "id": "show90lar",
     "name": "Show 90’lar",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_90lar.m3u8"
+    "streamUrl": "https://listen.radyotvonline.net/hls/play/show_90lar.m3u8",
+    "whatsapp": "0535 830 59 59",
+    "website": "https://www.showradyo.com.tr",
+    "instagram": "@showradyo"
   },
   {
     "id": "silivrimetropolfm",
@@ -3409,7 +3818,10 @@
     "name": "Slow 7",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8"
+    "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8",
+    "requestPhone": "0212 437 85 85",
+    "website": "https://www.radyo7.com",
+    "instagram": "@radyo7"
   },
   {
     "id": "somafm",
@@ -3465,7 +3877,10 @@
     "name": "Tgrt FM",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm?/;stream.mp3"
+    "streamUrl": "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm?/;stream.mp3",
+    "requestPhone": "0212 454 70 70",
+    "website": "https://tgrtfm.com.tr",
+    "instagram": "@tgrtfm932"
   },
   {
     "id": "therockradio",
@@ -3535,7 +3950,10 @@
     "name": "Virgin Radio Türkiye",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO128AAC.aac?/;stream.mp3"
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO128AAC.aac?/;stream.mp3",
+    "requestPhone": "0212 368 62 00",
+    "website": "https://karnaval.com",
+    "instagram": "@virginradiotr"
   },
   {
     "id": "viyanafm",
@@ -3584,7 +4002,9 @@
     "name": "Yön Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://stream.radyolarburada.com:8020/;?type=http&nocache=107036"
+    "streamUrl": "https://stream.radyolarburada.com:8020/;?type=http&nocache=107036",
+    "website": "https://yonradyo.com.tr",
+    "instagram": "@yonradyo"
   },
   {
     "id": "yorefm",
@@ -3619,7 +4039,10 @@
     "name": "24 Radyo",
     "category": "Yerel",
     "city": "İstanbul",
-    "streamUrl": "https://radyo24.radyotvonline.net/radyo24?/;stream.mp3"
+    "streamUrl": "https://radyo24.radyotvonline.net/radyo24?/;stream.mp3",
+    "requestPhone": "0212 473 20 00",
+    "website": "https://www.turkmedya.com.tr/24radyo",
+    "instagram": "@yirmidortradyo"
   },
   {
     "id": "894bizimradyo",
@@ -3766,7 +4189,11 @@
     "name": "Radyo Trafik İzmir",
     "category": "Yerel",
     "city": "İzmir",
-    "streamUrl": "https://wowza1.radyotvonline.com/saran/radyotrafikizmir.stream/playlist.m3u8"
+    "streamUrl": "https://wowza1.radyotvonline.com/saran/radyotrafikizmir.stream/playlist.m3u8",
+    "whatsapp": "0549 456 11 10",
+    "requestPhone": "0232 456 11 11",
+    "website": "https://www.radyotrafik.com",
+    "instagram": "@radyotrafikizmir"
   },
   {
     "id": "afsinfm",
