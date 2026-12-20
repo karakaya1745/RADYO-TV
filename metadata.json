@@ -1,44 +1,52 @@
 {
-  "revision": 2,
-  "updatedAt": "2026-12-20T00:27:46.487Z",
-  "channelCount": 739,
-  "totalRadios": 739,
+  "revision": 3,
+  "updatedAt": "2026-12-20",
+  "channelCount": 802,
+  "totalRadios": 802,
   "categories": [
     {
       "name": "Pop",
-      "count": 24
+      "count": 42
     },
     {
       "name": "Slow",
-      "count": 5
+      "count": 11
     },
     {
       "name": "Haber",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Arabesk",
-      "count": 6
+      "count": 10
     },
     {
       "name": "Türkü",
-      "count": 6
+      "count": 9
     },
     {
       "name": "Nostalji",
-      "count": 4
+      "count": 8
     },
     {
       "name": "Resmi",
-      "count": 5
+      "count": 14
     },
     {
       "name": "Dini",
-      "count": 1
+      "count": 8
+    },
+    {
+      "name": "Rock / Alternatif",
+      "count": 5
+    },
+    {
+      "name": "Klasik / Caz",
+      "count": 4
     },
     {
       "name": "Yerel",
-      "count": 679
+      "count": 680
     }
   ],
   "cityCount": 73,
@@ -119,7 +127,7 @@
   ],
   "files": {
     "channels.json": {
-      "sha256": "85b0f79ab2e0ab36bd3eafb3f304c6f0c1c5bf3f1076464544fbad629fbd7c28"
+      "sha256": "28d596023a0ae9d715164c1c7097642a8c65449b772f3d5de5a68ce2ac34c981"
     }
   }
 }

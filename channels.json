@@ -209,6 +209,116 @@
     "instagram": "@virginradiotr"
   },
   {
+    "id": "bestfm",
+    "name": "Best FM",
+    "category": "Pop",
+    "streamUrl": "https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8"
+  },
+  {
+    "id": "besthit",
+    "name": "Best Hit",
+    "category": "Pop",
+    "streamUrl": "https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8"
+  },
+  {
+    "id": "poptr",
+    "name": "Pop TR",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/POP_TRAAC.aac"
+  },
+  {
+    "id": "superyeni",
+    "name": "Süper Yeni",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_YENIAAC.aac"
+  },
+  {
+    "id": "dancehits",
+    "name": "Dance Hits",
+    "category": "Pop",
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC019_SO1AAC.aac"
+  },
+  {
+    "id": "fenomen2010lar",
+    "name": "Fenomen 2010'lar",
+    "category": "Pop",
+    "streamUrl": "https://live.radyofenomen.com/fenomen2010/128/icecast.audio"
+  },
+  {
+    "id": "kralturkfm",
+    "name": "Kral Türk FM",
+    "category": "Pop",
+    "streamUrl": "https://live.radyositesihazir.com/8032/stream"
+  },
+  {
+    "id": "genckralfm",
+    "name": "Genç Kral FM",
+    "category": "Pop",
+    "streamUrl": "https://anadolu.liderhost.com.tr:10853/;"
+  },
+  {
+    "id": "kissspeedup",
+    "name": "Kiss Speed Up",
+    "category": "Pop",
+    "streamUrl": "https://dijimedya.radyotvonline.net/speedup"
+  },
+  {
+    "id": "turkland",
+    "name": "Turkland",
+    "category": "Pop",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/turkland/playlist.m3u8"
+  },
+  {
+    "id": "kiyiturkce",
+    "name": "Kıyı Türkçe",
+    "category": "Pop",
+    "streamUrl": "https://kiyiturk.radioca.st/stream"
+  },
+  {
+    "id": "radyoaanadoluuniversitesi",
+    "name": "Radyo A (Anadolu Üniversitesi)",
+    "category": "Pop",
+    "city": "Eskişehir",
+    "streamUrl": "http://canli.radyoA.anadolu.edu.tr:44445/Radyo_A_MP3"
+  },
+  {
+    "id": "radiotedu",
+    "name": "RadioTEDU",
+    "category": "Pop",
+    "city": "Ankara",
+    "streamUrl": "https://stream.radiotedu.com/radio"
+  },
+  {
+    "id": "bestrap",
+    "name": "Best Rap",
+    "category": "Pop",
+    "streamUrl": "https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8"
+  },
+  {
+    "id": "bestkina",
+    "name": "Best Kına",
+    "category": "Pop",
+    "streamUrl": "https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8"
+  },
+  {
+    "id": "houseland",
+    "name": "Houseland",
+    "category": "Pop",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8"
+  },
+  {
+    "id": "danceland",
+    "name": "Danceland",
+    "category": "Pop",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8"
+  },
+  {
+    "id": "discoland",
+    "name": "Discoland",
+    "category": "Pop",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8"
+  },
+  {
     "id": "powerlove",
     "name": "Power Love",
     "category": "Slow",
@@ -254,6 +364,42 @@
     "requestPhone": "0212 354 30 00",
     "website": "https://www.turkuvazradyolar.com",
     "instagram": "@radyoturkuvaz"
+  },
+  {
+    "id": "bestslow",
+    "name": "Best Slow",
+    "category": "Slow",
+    "streamUrl": "https://hepsibest.radyotvonline.net/bestslow"
+  },
+  {
+    "id": "turkuvazromantik",
+    "name": "Turkuvaz Romantik",
+    "category": "Slow",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazromantik/playlist.m3u8"
+  },
+  {
+    "id": "turkuvazsoft",
+    "name": "Turkuvaz Soft",
+    "category": "Slow",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/radyosoft/playlist.m3u8"
+  },
+  {
+    "id": "akustikland",
+    "name": "Akustikland",
+    "category": "Slow",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8"
+  },
+  {
+    "id": "kalbedokunansarkilar",
+    "name": "Kalbe Dokunan Şarkılar",
+    "category": "Slow",
+    "streamUrl": "https://live.sinirsizhost.com.tr/8058/stream"
+  },
+  {
+    "id": "radyoodtueasy",
+    "name": "Radyo ODTÜ Easy",
+    "category": "Slow",
+    "streamUrl": "https://stream3.radyoodtu.com.tr:8000/easy"
   },
   {
     "id": "ahaberradyo",
@@ -334,6 +480,18 @@
     "website": "https://radyo.trt.net.tr"
   },
   {
+    "id": "apararadyo",
+    "name": "A Para Radyo",
+    "category": "Haber",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8"
+  },
+  {
+    "id": "replaynewsturkce",
+    "name": "Replay News Türkçe",
+    "category": "Haber",
+    "streamUrl": "https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3"
+  },
+  {
     "id": "arabeskfm",
     "name": "Arabesk FM",
     "category": "Arabesk",
@@ -379,6 +537,30 @@
     "requestPhone": "0212 437 85 85",
     "website": "https://www.radyo7.com",
     "instagram": "@radyo7"
+  },
+  {
+    "id": "radyomeyhane",
+    "name": "Radyo Meyhane",
+    "category": "Arabesk",
+    "streamUrl": "https://stream.radiojar.com/14wbvawntg0uv"
+  },
+  {
+    "id": "ulusalarabesk",
+    "name": "Ulusal Arabesk",
+    "category": "Arabesk",
+    "streamUrl": "https://radio.guventechnology.com/9334/stream"
+  },
+  {
+    "id": "arabeskvadisi",
+    "name": "Arabesk Vadisi",
+    "category": "Arabesk",
+    "streamUrl": "https://arabeskv.80.yayin.com.tr/"
+  },
+  {
+    "id": "arabeskland",
+    "name": "Arabeskland",
+    "category": "Arabesk",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8"
   },
   {
     "id": "karadenizfm",
@@ -432,6 +614,24 @@
     "website": "https://radyo.trt.net.tr"
   },
   {
+    "id": "turkuradyo",
+    "name": "Türkü Radyo",
+    "category": "Türkü",
+    "streamUrl": "https://yayin.turkhosted.com/4591/stream"
+  },
+  {
+    "id": "turkuvazanadolu",
+    "name": "Turkuvaz Anadolu",
+    "category": "Türkü",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8"
+  },
+  {
+    "id": "havinfm",
+    "name": "Havin FM",
+    "category": "Türkü",
+    "streamUrl": "http://yayin6.radyohizmeti.com:7050/;stream.mp3"
+  },
+  {
     "id": "palnostalji",
     "name": "Pal Nostalji",
     "category": "Nostalji",
@@ -459,6 +659,30 @@
     "whatsapp": "0212 945 45 45",
     "website": "https://radyo45lik.com",
     "instagram": "@radyo45lik"
+  },
+  {
+    "id": "altinsarkilar",
+    "name": "Altın Şarkılar",
+    "category": "Nostalji",
+    "streamUrl": "https://moondigitalmaster.radyotvonline.net/altinsarkilar/playlist.m3u8"
+  },
+  {
+    "id": "turkuvaznostalji",
+    "name": "Turkuvaz Nostalji",
+    "category": "Nostalji",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvaznostalji/playlist.m3u8"
+  },
+  {
+    "id": "turkuvazmusiki",
+    "name": "Turkuvaz Musiki",
+    "category": "Nostalji",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8"
+  },
+  {
+    "id": "dedeminradyosu",
+    "name": "Dedemin Radyosu",
+    "category": "Nostalji",
+    "streamUrl": "https://anadolu.liderhost.com.tr/9002/stream"
   },
   {
     "id": "radyoturkuvaz",
@@ -504,12 +728,167 @@
     "website": "https://radyo.trt.net.tr"
   },
   {
+    "id": "trtradyokurdi",
+    "name": "TRT Radyo Kurdî",
+    "category": "Resmi",
+    "streamUrl": "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtmemleketimfm",
+    "name": "TRT Memleketim FM",
+    "category": "Resmi",
+    "streamUrl": "https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtantalyaradyosu",
+    "name": "TRT Antalya Radyosu",
+    "category": "Resmi",
+    "city": "Antalya",
+    "streamUrl": "https://radio-trtantalya.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trttrabzonradyosu",
+    "name": "TRT Trabzon Radyosu",
+    "category": "Resmi",
+    "city": "Trabzon",
+    "streamUrl": "https://radio-trttrabzon.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trterzurumradyosu",
+    "name": "TRT Erzurum Radyosu",
+    "category": "Resmi",
+    "city": "Erzurum",
+    "streamUrl": "https://radio-trterzurum.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtcukurovaradyosu",
+    "name": "TRT Çukurova Radyosu",
+    "category": "Resmi",
+    "streamUrl": "https://radio-trtcukurova.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtgapdiyarbakirradyosu",
+    "name": "TRT GAP Diyarbakır Radyosu",
+    "category": "Resmi",
+    "city": "Diyarbakır",
+    "streamUrl": "https://radio-trtgap.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trttsr",
+    "name": "TRT TSR (Türkiye'nin Sesi Radyosu)",
+    "category": "Resmi",
+    "streamUrl": "https://radio-trttsr.medya.trt.com.tr/master.m3u8"
+  },
+  {
+    "id": "trtradyoarabi",
+    "name": "TRT Radyo Arabi",
+    "category": "Resmi",
+    "streamUrl": "https://radio-trtarabi.medya.trt.com.tr/master.m3u8"
+  },
+  {
     "id": "diyanetradyo",
     "name": "Diyanet Radyo",
     "category": "Dini",
     "streamUrl": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8",
     "whatsapp": "0533 013 80 90",
     "website": "https://diniyayinlar.diyanet.gov.tr"
+  },
+  {
+    "id": "vavradyo",
+    "name": "Vav Radyo",
+    "category": "Dini",
+    "streamUrl": "https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8"
+  },
+  {
+    "id": "lalegulfm",
+    "name": "Lalegül FM",
+    "category": "Dini",
+    "streamUrl": "https://icecast.netmedya.net/lalegulfm"
+  },
+  {
+    "id": "radyoilahi",
+    "name": "Radyo İlahi",
+    "category": "Dini",
+    "streamUrl": "https://anadolu.liderhost.com.tr:10994/;"
+  },
+  {
+    "id": "dostfm",
+    "name": "Dost FM",
+    "category": "Dini",
+    "city": "Ankara",
+    "streamUrl": "http://yayin.dostfm.com:8920/;.mp3?no_dl"
+  },
+  {
+    "id": "radyokuran",
+    "name": "Radyo Kur'an",
+    "category": "Dini",
+    "streamUrl": "https://anadolu.liderhost.com.tr:8555/stream"
+  },
+  {
+    "id": "radyomeal",
+    "name": "Radyo Meal (Türkçe Kur'an Meali)",
+    "category": "Dini",
+    "streamUrl": "https://anadolu.liderhost.com.tr:10995/;"
+  },
+  {
+    "id": "mplradyo",
+    "name": "MPL Radyo",
+    "category": "Dini",
+    "streamUrl": "https://canli.hidayetradyolari.com/listen/mpl_radyo/radio.mp3"
+  },
+  {
+    "id": "standartfm",
+    "name": "Standart FM",
+    "category": "Rock / Alternatif",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/standartfm/playlist.m3u8"
+  },
+  {
+    "id": "turkrockfm",
+    "name": "Türk Rock FM",
+    "category": "Rock / Alternatif",
+    "streamUrl": "https://yayin5.radyohizmeti.com/8090/stream"
+  },
+  {
+    "id": "radyoodturock",
+    "name": "Radyo ODTÜ Rock",
+    "category": "Rock / Alternatif",
+    "streamUrl": "http://stream.radyoodtu.com.tr/rock"
+  },
+  {
+    "id": "radiotedurock",
+    "name": "RadioTEDU Rock",
+    "category": "Rock / Alternatif",
+    "streamUrl": "https://stream.radiotedu.com/rock"
+  },
+  {
+    "id": "kiyimuzik",
+    "name": "Kıyı Müzik",
+    "category": "Rock / Alternatif",
+    "streamUrl": "https://kiyi.radioca.st/stream"
+  },
+  {
+    "id": "classicland",
+    "name": "Classicland",
+    "category": "Klasik / Caz",
+    "streamUrl": "https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8"
+  },
+  {
+    "id": "radiotedujazz",
+    "name": "RadioTEDU Jazz",
+    "category": "Klasik / Caz",
+    "streamUrl": "https://stream.radiotedu.com/cazz"
+  },
+  {
+    "id": "radioteduclassic",
+    "name": "RadioTEDU Classic",
+    "category": "Klasik / Caz",
+    "streamUrl": "https://stream.radiotedu.com/classic"
+  },
+  {
+    "id": "kiyicaz",
+    "name": "Kıyı Caz",
+    "category": "Klasik / Caz",
+    "streamUrl": "https://caz.radioca.st/stream"
   },
   {
     "id": "adanaefsaneradyo",
@@ -5538,5 +5917,12 @@
     "category": "Yerel",
     "city": "Zonguldak",
     "streamUrl": "https://sonic.dcnet.com.tr/8078/stream?"
+  },
+  {
+    "id": "erzincannostaljiradyo",
+    "name": "Erzincan Nostalji Radyo",
+    "category": "Yerel",
+    "city": "Erzincan",
+    "streamUrl": "https://erzincannostalji.ozelip.com/8238/stream"
   }
 ]
