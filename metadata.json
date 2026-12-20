@@ -1,32 +1,32 @@
 {
-  "revision": 3,
-  "updatedAt": "2026-12-20",
-  "channelCount": 802,
-  "totalRadios": 802,
+  "revision": 4,
+  "updatedAt": "2026-12-21",
+  "channelCount": 937,
+  "totalRadios": 937,
   "categories": [
     {
       "name": "Pop",
-      "count": 42
+      "count": 83
     },
     {
       "name": "Slow",
-      "count": 11
+      "count": 18
     },
     {
       "name": "Haber",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Arabesk",
-      "count": 10
+      "count": 13
     },
     {
       "name": "Türkü",
-      "count": 9
+      "count": 16
     },
     {
       "name": "Nostalji",
-      "count": 8
+      "count": 12
     },
     {
       "name": "Resmi",
@@ -34,7 +34,7 @@
     },
     {
       "name": "Dini",
-      "count": 8
+      "count": 16
     },
     {
       "name": "Rock / Alternatif",
@@ -42,25 +42,25 @@
     },
     {
       "name": "Klasik / Caz",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Yerel",
-      "count": 680
+      "count": 743
     }
   ],
-  "cityCount": 73,
+  "cityCount": 79,
   "cities": [
     "Adana",
     "Adıyaman",
     "Afyonkarahisar",
-    "Ağrı",
     "Aksaray",
     "Amasya",
     "Ankara",
     "Antalya",
     "Artvin",
     "Aydın",
+    "Ağrı",
     "Balıkesir",
     "Bartın",
     "Batman",
@@ -71,9 +71,11 @@
     "Bolu",
     "Bursa",
     "Çanakkale",
+    "Çankırı",
     "Çorum",
     "Denizli",
     "Diyarbakır",
+    "Düzce",
     "Edirne",
     "Elazığ",
     "Erzincan",
@@ -81,24 +83,26 @@
     "Eskişehir",
     "Gaziantep",
     "Giresun",
+    "Hakkari",
     "Hatay",
-    "Iğdır",
     "Isparta",
     "İstanbul",
     "İzmir",
+    "Iğdır",
+    "KKTC",
     "Kahramanmaraş",
+    "Karabük",
     "Karaman",
     "Kars",
     "Kastamonu",
     "Kayseri",
-    "Kırıkkale",
-    "Kırklareli",
-    "Kırşehir",
     "Kilis",
-    "KKTC",
     "Kocaeli",
     "Konya",
     "Kütahya",
+    "Kırklareli",
+    "Kırıkkale",
+    "Kırşehir",
     "Malatya",
     "Manisa",
     "Mardin",
@@ -112,9 +116,11 @@
     "Rize",
     "Sakarya",
     "Samsun",
+    "Siirt",
     "Sinop",
     "Sivas",
     "Şanlıurfa",
+    "Şırnak",
     "Tekirdağ",
     "Tokat",
     "Trabzon",
@@ -127,7 +133,7 @@
   ],
   "files": {
     "channels.json": {
-      "sha256": "28d596023a0ae9d715164c1c7097642a8c65449b772f3d5de5a68ce2ac34c981"
+      "sha256": "148b0eaf286b214c967dfffdd72a7720c5f4350b8dbd1f43072d69c45a45d717"
     }
   }
 }
